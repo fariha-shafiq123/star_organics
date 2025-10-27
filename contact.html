@@ -1,0 +1,1702 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us - STAR Organic</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@600;700&family=Roboto:wght@400;500&display=swap"
+        rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        :root {
+            --primary-green: #2E7D32;
+            --secondary-gold: #E3A517;
+            --dark-brown: #3F2E27;
+            --light-cream: #f9f6f2;
+            --forest-green: #465e2a;
+            --light-green: #e8f5e9;
+            --warm-beige: #f5f0e6;
+            --soft-orange: #ffb74d;
+            --earth-red: #8d6e63;
+            --sky-blue: #4fc3f7;
+            --berry-red: #e57373;
+            --herb-green: #66bb6a;
+            --sunflower-yellow: #ffd54f;
+            --success-green: #27ae60;
+            --warning-orange: #f39c12;
+            --error-red: #e74c3c;
+        }
+
+        body {
+            font-family: 'Roboto', sans-serif;
+            color: #333;
+            line-height: 1.6;
+            background: linear-gradient(135deg, var(--light-cream) 0%, var(--warm-beige) 100%);
+            position: relative;
+            overflow-x: hidden;
+        }
+
+        /* Background Elements */
+        .background-elements {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            pointer-events: none;
+            z-index: -1;
+        }
+
+        .floating-leaf {
+            position: absolute;
+            color: rgba(46, 125, 50, 0.1);
+            font-size: 2rem;
+            animation: float 6s ease-in-out infinite;
+        }
+
+        .leaf-1 { top: 10%; left: 5%; animation-delay: 0s; }
+        .leaf-2 { top: 20%; right: 10%; animation-delay: 2s; }
+        .leaf-3 { bottom: 30%; left: 15%; animation-delay: 4s; }
+        .leaf-4 { bottom: 15%; right: 5%; animation-delay: 1s; }
+
+        @keyframes float {
+            0%, 100% { transform: translateY(0px) rotate(0deg); }
+            50% { transform: translateY(-20px) rotate(10deg); }
+        }
+
+        h1, h2, h3, h4, h5, h6 {
+            font-family: 'Poppins', sans-serif;
+            font-weight: 600;
+        }
+
+        /* Navbar */
+        .navbar {
+            background-color: rgba(255, 255, 255, 0.95);
+            backdrop-filter: blur(10px);
+            box-shadow: 0 2px 20px rgba(0, 0, 0, 0.1);
+            padding: 15px 0;
+            transition: all 0.3s;
+        }
+
+        .navbar-brand {
+            font-family: 'Poppins', sans-serif;
+            font-weight: 700;
+            color: var(--primary-green) !important;
+            font-size: 1.8rem;
+        }
+
+        .nav-link {
+            color: var(--dark-brown) !important;
+            font-weight: 500;
+            margin: 0 8px;
+            transition: color 0.3s;
+            position: relative;
+        }
+
+        .nav-link:hover, .nav-link.active {
+            color: var(--secondary-gold) !important;
+        }
+
+        .nav-link::after {
+            content: '';
+            position: absolute;
+            width: 0;
+            height: 2px;
+            bottom: 0;
+            left: 0;
+            background: linear-gradient(90deg, var(--secondary-gold), var(--soft-orange));
+            transition: width 0.3s;
+        }
+
+        .nav-link:hover::after, .nav-link.active::after {
+            width: 100%;
+        }
+
+        .dropdown-menu {
+            border: none;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.15);
+            border-radius: 12px;
+            backdrop-filter: blur(10px);
+            background: rgba(255, 255, 255, 0.95);
+        }
+
+        .dropdown-item {
+            color: var(--dark-brown);
+            transition: all 0.3s;
+            border-radius: 6px;
+            margin: 2px 8px;
+            width: calc(100% - 16px);
+        }
+
+        .dropdown-item:hover {
+            background: linear-gradient(135deg, var(--light-green), var(--sky-blue));
+            color: white;
+            transform: translateX(5px);
+        }
+
+        /* Page Header */
+        .page-header {
+            position: relative;
+            padding: 160px 0 80px;
+            text-align: center;
+            color: white;
+            margin-top: 76px;
+            overflow: hidden;
+        }
+
+        .header-bg-overlay {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(135deg, 
+                rgba(46, 125, 50, 0.9) 0%, 
+                rgba(70, 94, 42, 0.85) 50%, 
+                rgba(227, 165, 23, 0.8) 100%),
+                url('https://images.unsplash.com/photo-1574323347407-f5e1ad6d020b?ixlib=rb-4.0.3&auto=format&fit=crop&w=2000&q=80');
+            background-size: cover;
+            background-position: center;
+        }
+
+        .header-content {
+            position: relative;
+            z-index: 2;
+        }
+
+        .page-header h1 {
+            font-size: 3.5rem;
+            margin-bottom: 20px;
+            animation: fadeInDown 1s ease;
+            text-shadow: 2px 2px 8px rgba(0, 0, 0, 0.3);
+            background: linear-gradient(135deg, #fff, var(--sunflower-yellow));
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+
+        .page-header p {
+            font-size: 1.3rem;
+            max-width: 600px;
+            margin: 0 auto 40px;
+            animation: fadeInUp 1s ease;
+            opacity: 0.9;
+        }
+
+        .header-decoration {
+            margin-top: 30px;
+        }
+
+        .decoration-leaf {
+            display: inline-block;
+            animation: bounce 2s ease-in-out infinite;
+        }
+
+        .decoration-leaf i {
+            font-size: 2.5rem;
+            color: var(--sunflower-yellow);
+            text-shadow: 0 0 20px rgba(255, 213, 79, 0.5);
+        }
+
+        @keyframes bounce {
+            0%, 20%, 50%, 80%, 100% { transform: translateY(0); }
+            40% { transform: translateY(-10px); }
+            60% { transform: translateY(-5px); }
+        }
+
+        @keyframes fadeInDown {
+            from {
+                opacity: 0;
+                transform: translateY(-50px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        @keyframes fadeInUp {
+            from {
+                opacity: 0;
+                transform: translateY(50px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        /* Customer Care Section (We're Here For You) */
+        .customer-care {
+            padding: 100px 0;
+            background: white;
+        }
+
+        .section-header {
+            text-align: center;
+            margin-bottom: 60px;
+        }
+
+        .section-header h2 {
+            color: var(--dark-brown);
+            font-family: 'Poppins', sans-serif;
+            font-size: 2.5rem;
+            margin-bottom: 15px;
+            position: relative;
+            display: inline-block;
+        }
+
+        .section-header h2::after {
+            content: '';
+            display: block;
+            width: 80px;
+            height: 4px;
+            background: var(--secondary-gold);
+            margin: 15px auto;
+            border-radius: 2px;
+        }
+
+        .section-header p {
+            color: #666;
+            max-width: 600px;
+            margin: 0 auto;
+            font-size: 1.1rem;
+        }
+
+        .care-container {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 50px;
+            max-width: 1000px;
+            margin: 0 auto;
+        }
+
+        .feedback-form {
+            background: var(--light-cream);
+            padding: 40px;
+            border-radius: 12px;
+            box-shadow: 0 8px 25px rgba(0, 0, 0, 0.1);
+        }
+
+        .feedback-form h3 {
+            color: var(--dark-brown);
+            margin-bottom: 25px;
+            font-size: 1.5rem;
+        }
+
+        .form-group {
+            margin-bottom: 20px;
+            position: relative;
+        }
+
+        .form-group .error-message {
+            color: var(--error-red);
+            font-size: 0.85rem;
+            margin-top: 5px;
+            display: none;
+        }
+
+        .form-group.error .error-message {
+            display: block;
+        }
+
+        .form-group.error input,
+        .form-group.error textarea,
+        .form-group.error select {
+            border-color: var(--error-red);
+            box-shadow: 0 0 0 3px rgba(231, 76, 60, 0.1);
+        }
+
+        .feedback-form input,
+        .feedback-form textarea {
+            width: 100%;
+            padding: 15px;
+            border: 2px solid #e0e0e0;
+            border-radius: 8px;
+            font-size: 1rem;
+            transition: all 0.3s;
+            box-sizing: border-box;
+            font-family: 'Roboto', sans-serif;
+        }
+
+        .feedback-form input:focus,
+        .feedback-form textarea:focus {
+            outline: none;
+            border-color: var(--primary-green);
+            box-shadow: 0 0 0 3px rgba(46, 125, 50, 0.1);
+        }
+
+        .btn-primary {
+            background: linear-gradient(135deg, var(--secondary-gold), var(--soft-orange));
+            border-radius: 50px;
+            padding: 15px 30px;
+            font-weight: 600;
+            border: none;
+            color: #fff;
+            transition: 0.3s;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+            text-decoration: none;
+            display: inline-block;
+            font-size: 1rem;
+            cursor: pointer;
+            width: 100%;
+        }
+
+        .btn-primary:hover {
+            background: linear-gradient(135deg, var(--soft-orange), var(--sunflower-yellow));
+            transform: translateY(-3px);
+            box-shadow: 0 6px 18px rgba(0, 0, 0, 0.2);
+            color: white;
+        }
+
+        .contact-info {
+            background: var(--forest-green);
+            color: white;
+            padding: 40px;
+            border-radius: 12px;
+            box-shadow: 0 8px 25px rgba(0, 0, 0, 0.1);
+        }
+
+        .contact-info h3 {
+            color: var(--secondary-gold);
+            margin-bottom: 25px;
+            font-size: 1.5rem;
+        }
+
+        .contact-item {
+            display: flex;
+            align-items: center;
+            margin-bottom: 20px;
+            padding: 10px 0;
+            transition: all 0.3s;
+            cursor: pointer;
+        }
+
+        .contact-item:hover {
+            transform: translateX(5px);
+            color: var(--secondary-gold);
+        }
+
+        .contact-item i {
+            width: 30px;
+            font-size: 1.2rem;
+            margin-right: 15px;
+        }
+
+        .social-links {
+            display: flex;
+            gap: 15px;
+            margin-top: 30px;
+        }
+
+        .social-links a {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            width: 45px;
+            height: 45px;
+            background: rgba(255, 255, 255, 0.1);
+            border-radius: 50%;
+            transition: all 0.3s;
+            color: white;
+            text-decoration: none;
+        }
+
+        .social-links a:hover {
+            background: var(--secondary-gold);
+            transform: translateY(-3px);
+        }
+
+        /* Send Us a Message Section (New Section) */
+        .message-section {
+            padding: 100px 0;
+            background-color: var(--light-cream);
+        }
+
+        .message-container {
+            max-width: 800px;
+            margin: 0 auto;
+        }
+
+        .contact-form-container {
+            background: white;
+            padding: 50px 40px;
+            border-radius: 20px;
+            box-shadow: 0 20px 40px rgba(0, 0, 0, 0.1);
+            border: 1px solid rgba(255, 255, 255, 0.5);
+        }
+
+        .contact-form {
+            display: flex;
+            flex-direction: column;
+            gap: 25px;
+        }
+
+        .form-row {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 20px;
+        }
+
+        .form-group {
+            position: relative;
+            margin-bottom: 10px;
+        }
+
+        .form-group label {
+            display: block;
+            margin-bottom: 8px;
+            font-weight: 500;
+            color: var(--dark-brown);
+            transition: all 0.3s ease;
+        }
+
+        .form-group.focused label {
+            color: var(--primary-green);
+            transform: translateY(-2px);
+        }
+
+        .form-group input,
+        .form-group select,
+        .form-group textarea {
+            width: 100%;
+            padding: 15px 20px 15px 50px;
+            border: 2px solid #e0e0e0;
+            border-radius: 12px;
+            font-size: 1rem;
+            transition: all 0.3s ease;
+            background: #fafafa;
+            font-family: 'Roboto', sans-serif;
+        }
+
+        .form-group textarea {
+            padding: 15px 20px 15px 50px;
+            resize: vertical;
+            min-height: 120px;
+        }
+
+        .form-group select {
+            appearance: none;
+            background-image: url("data:image/svg+xml;charset=UTF-8,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='currentColor' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3e%3cpolyline points='6 9 12 15 18 9'%3e%3c/polyline%3e%3c/svg%3e");
+            background-repeat: no-repeat;
+            background-position: right 15px center;
+            background-size: 16px;
+        }
+
+        .form-group input:focus,
+        .form-group select:focus,
+        .form-group textarea:focus {
+            outline: none;
+            border-color: var(--primary-green);
+            background: white;
+            box-shadow: 0 0 0 3px rgba(46, 125, 50, 0.1);
+            transform: translateY(-2px);
+        }
+
+        .input-icon {
+            position: absolute;
+            left: 20px;
+            top: 50%;
+            transform: translateY(-50%);
+            color: #999;
+            transition: all 0.3s ease;
+            z-index: 2;
+        }
+
+        .form-group.focused .input-icon {
+            color: var(--primary-green);
+            transform: translateY(-50%) scale(1.1);
+        }
+
+        .textarea-icon {
+            top: 25px;
+            transform: none;
+        }
+
+        .form-group.focused .textarea-icon {
+            transform: scale(1.1);
+        }
+
+        .form-actions {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-top: 20px;
+        }
+
+        .submit-btn {
+            background: linear-gradient(135deg, var(--secondary-gold), var(--soft-orange));
+            color: white;
+            border: none;
+            padding: 18px 35px;
+            border-radius: 50px;
+            font-weight: 600;
+            font-size: 1.1rem;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            box-shadow: 0 8px 25px rgba(227, 165, 23, 0.3);
+            display: flex;
+            align-items: center;
+        }
+
+        .submit-btn:hover {
+            background: linear-gradient(135deg, var(--soft-orange), var(--sunflower-yellow));
+            transform: translateY(-3px);
+            box-shadow: 0 12px 30px rgba(227, 165, 23, 0.4);
+        }
+
+        .form-note {
+            font-size: 0.9rem;
+            color: #888;
+            display: flex;
+            align-items: center;
+        }
+
+        /* FAQ Section */
+        .faq-section {
+            padding: 100px 0;
+            background-color: white;
+        }
+
+        .faq-grid {
+            max-width: 800px;
+            margin: 0 auto;
+        }
+
+        .faq-item {
+            background: white;
+            border-radius: 15px;
+            margin-bottom: 20px;
+            box-shadow: 0 5px 20px rgba(0, 0, 0, 0.08);
+            overflow: hidden;
+            transition: all 0.3s ease;
+            opacity: 0;
+            transform: translateY(30px);
+        }
+
+        .faq-item.show {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        .faq-item:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.12);
+        }
+
+        .faq-question {
+            padding: 25px 30px;
+            cursor: pointer;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            background: white;
+            transition: all 0.3s ease;
+        }
+
+        .faq-question:hover {
+            background: rgba(46, 125, 50, 0.02);
+        }
+
+        .faq-question h4 {
+            font-size: 1.2rem;
+            color: var(--dark-brown);
+            margin: 0;
+        }
+
+        .faq-question i {
+            color: var(--primary-green);
+            transition: all 0.3s ease;
+        }
+
+        .faq-answer {
+            padding: 0 30px;
+            max-height: 0;
+            overflow: hidden;
+            transition: all 0.3s ease;
+            background: rgba(46, 125, 50, 0.02);
+        }
+
+        .faq-answer.active {
+            padding: 0 30px 25px;
+            max-height: 200px;
+        }
+
+        .faq-answer p {
+            color: #666;
+            line-height: 1.6;
+            margin: 0;
+        }
+
+        /* Support Section */
+        .support-section {
+            padding: 80px 0;
+            background: white;
+        }
+
+        .support-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 30px;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .support-card {
+            text-align: center;
+            padding: 40px 30px;
+            background: linear-gradient(135deg, #fff, var(--light-cream));
+            border-radius: 20px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+            transition: all 0.3s ease;
+            opacity: 0;
+            transform: translateY(30px);
+        }
+
+        .support-card.show {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        .support-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 20px 40px rgba(0, 0, 0, 0.15);
+        }
+
+        .support-icon {
+            width: 80px;
+            height: 80px;
+            background: linear-gradient(135deg, var(--primary-green), var(--herb-green));
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: 0 auto 25px;
+            font-size: 2rem;
+            color: white;
+        }
+
+        .support-card h4 {
+            font-size: 1.3rem;
+            margin-bottom: 15px;
+            color: var(--dark-brown);
+        }
+
+        .support-card p {
+            color: #666;
+            line-height: 1.6;
+        }
+
+        /* Feedback Section */
+        .feedback-section {
+            padding: 100px 0;
+            background: linear-gradient(135deg, var(--light-cream), var(--warm-beige));
+        }
+
+        .feedback-options {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+            max-width: 1000px;
+            margin: 0 auto;
+        }
+
+        .feedback-option {
+            background: white;
+            padding: 40px 30px;
+            border-radius: 20px;
+            text-align: center;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+            transition: all 0.3s ease;
+            opacity: 0;
+            transform: translateY(30px);
+        }
+
+        .feedback-option.show {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        .feedback-option:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 20px 40px rgba(0, 0, 0, 0.15);
+        }
+
+        .feedback-icon {
+            width: 80px;
+            height: 80px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: 0 auto 25px;
+            font-size: 2rem;
+            color: white;
+        }
+
+        .feedback-option:nth-child(1) .feedback-icon {
+            background: linear-gradient(135deg, var(--sunflower-yellow), #ffb300);
+        }
+
+        .feedback-option:nth-child(2) .feedback-icon {
+            background: linear-gradient(135deg, var(--sky-blue), #039be5);
+        }
+
+        .feedback-option:nth-child(3) .feedback-icon {
+            background: linear-gradient(135deg, var(--berry-red), #f44336);
+        }
+
+        .feedback-option h4 {
+            font-size: 1.3rem;
+            margin-bottom: 15px;
+            color: var(--dark-brown);
+        }
+
+        .feedback-option p {
+            color: #666;
+            margin-bottom: 25px;
+            line-height: 1.6;
+        }
+
+        .feedback-btn {
+            padding: 15px 30px;
+            border: none;
+            border-radius: 50px;
+            font-weight: 600;
+            font-size: 1rem;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            display: inline-flex;
+            align-items: center;
+            text-decoration: none;
+        }
+
+        .rate-btn {
+            background: linear-gradient(135deg, var(--sunflower-yellow), #ffb300);
+            color: white;
+        }
+
+        .review-btn {
+            background: linear-gradient(135deg, var(--sky-blue), #039be5);
+            color: white;
+        }
+
+        .issue-btn {
+            background: linear-gradient(135deg, var(--berry-red), #f44336);
+            color: white;
+        }
+
+        .feedback-btn:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+        }
+
+        /* Floating Feedback Button */
+        .floating-feedback {
+            position: fixed;
+            bottom: 30px;
+            right: 30px;
+            z-index: 1000;
+        }
+
+        .feedback-float-btn {
+            background: linear-gradient(135deg, var(--secondary-gold), var(--soft-orange));
+            color: white;
+            border: none;
+            padding: 15px 25px;
+            border-radius: 50px;
+            font-weight: 600;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            box-shadow: 0 8px 25px rgba(227, 165, 23, 0.4);
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            animation: pulse 2s infinite;
+        }
+
+        @keyframes pulse {
+            0% { transform: scale(1); }
+            50% { transform: scale(1.05); }
+            100% { transform: scale(1); }
+        }
+
+        .feedback-float-btn:hover {
+            background: linear-gradient(135deg, var(--soft-orange), var(--sunflower-yellow));
+            transform: translateY(-3px);
+            box-shadow: 0 12px 30px rgba(227, 165, 23, 0.5);
+        }
+
+        /* Footer */
+        footer {
+            background: linear-gradient(135deg, var(--dark-brown), #2c1e18);
+            color: white;
+            padding: 80px 0 20px;
+            position: relative;
+        }
+
+        .footer-content {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 40px;
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        .footer-section h4 {
+            color: var(--secondary-gold);
+            margin-bottom: 25px;
+            font-size: 1.3rem;
+        }
+
+        .footer-section p, .footer-section a {
+            color: #ddd;
+            margin-bottom: 12px;
+            display: block;
+            text-decoration: none;
+            transition: all 0.3s;
+        }
+
+        .footer-section a:hover {
+            color: var(--secondary-gold);
+            transform: translateX(5px);
+        }
+
+        .footer-section .social-links {
+            display: flex;
+            gap: 15px;
+            margin-top: 20px;
+        }
+
+        .footer-section .social-links a {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            width: 45px;
+            height: 45px;
+            background: rgba(255, 255, 255, 0.1);
+            border-radius: 50%;
+            transition: all 0.3s;
+        }
+
+        .footer-section .social-links a:hover {
+            background: linear-gradient(135deg, var(--secondary-gold), var(--soft-orange));
+            transform: translateY(-3px);
+        }
+
+        .copyright {
+            text-align: center;
+            padding-top: 40px;
+            border-top: 1px solid rgba(255, 255, 255, 0.1);
+            margin-top: 50px;
+            width: 100%;
+        }
+
+        /* Back to top */
+        #backToTop {
+            position: fixed;
+            bottom: 100px;
+            right: 30px;
+            display: none;
+            background: linear-gradient(135deg, var(--secondary-gold), var(--soft-orange));
+            color: #fff;
+            border: none;
+            width: 60px;
+            height: 60px;
+            border-radius: 50%;
+            font-size: 20px;
+            cursor: button;
+            box-shadow: 0 8px 25px rgba(227, 165, 23, 0.4);
+            z-index: 1000;
+            transition: 0.3s;
+        }
+
+        #backToTop:hover {
+            background: linear-gradient(135deg, var(--soft-orange), var(--sunflower-yellow));
+            transform: scale(1.1) translateY(-5px);
+        }
+
+        /* Success Message */
+        .success-message {
+            display: none;
+            background: var(--success-green);
+            color: white;
+            padding: 15px 20px;
+            border-radius: 8px;
+            margin-top: 20px;
+            text-align: center;
+            animation: fadeIn 0.5s ease;
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0; }
+            to { opacity: 1; }
+        }
+
+        /* Responsive Design */
+        @media (max-width: 992px) {
+            .care-container {
+                grid-template-columns: 1fr;
+            }
+            
+            .form-row {
+                grid-template-columns: 1fr;
+            }
+            
+            .page-header h1 {
+                font-size: 2.8rem;
+            }
+            
+            .section-header h2 {
+                font-size: 2.2rem;
+            }
+        }
+
+        @media (max-width: 768px) {
+            .page-header {
+                padding: 140px 0 60px;
+            }
+            
+            .page-header h1 {
+                font-size: 2.2rem;
+            }
+            
+            .section-header h2 {
+                font-size: 2rem;
+            }
+            
+            .feedback-form,
+            .contact-info {
+                padding: 30px;
+            }
+            
+            .contact-form-container {
+                padding: 30px 25px;
+            }
+            
+            .support-grid,
+            .feedback-options {
+                grid-template-columns: 1fr;
+            }
+            
+            .form-actions {
+                flex-direction: column;
+                gap: 15px;
+                text-align: center;
+            }
+            
+            .feedback-float-btn span {
+                display: none;
+            }
+            
+            .feedback-float-btn {
+                padding: 15px;
+            }
+        }
+
+        @media (max-width: 576px) {
+            .page-header h1 {
+                font-size: 2rem;
+            }
+            
+            .section-header h2 {
+                font-size: 1.8rem;
+            }
+            
+            .feedback-form,
+            .contact-info {
+                padding: 20px;
+            }
+            
+            .contact-form-container {
+                padding: 20px;
+            }
+            
+            .footer-content {
+                grid-template-columns: 1fr;
+                text-align: center;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <!-- Background Elements -->
+    <div class="background-elements">
+        <div class="floating-leaf leaf-1"><i class="fas fa-leaf"></i></div>
+        <div class="floating-leaf leaf-2"><i class="fas fa-seedling"></i></div>
+        <div class="floating-leaf leaf-3"><i class="fas fa-spa"></i></div>
+        <div class="floating-leaf leaf-4"><i class="fas fa-leaf"></i></div>
+    </div>
+    
+    <!-- Navbar -->
+    <header>
+        <nav class="navbar navbar-expand-lg fixed-top">
+            <div class="container">
+                <a class="navbar-brand" href="index.html">
+                    <i class="fas fa-leaf me-2"></i>STAR Organic
+                </a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
+                    aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse justify-content-end" id="navbarNav">
+                    <ul class="navbar-nav">
+                        <li class="nav-item">
+                            <a class="nav-link" href="index.html">Home</a>
+                        </li>
+                         <li class="nav-item">
+                            <a class="nav-link" href="products.html">Products</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="gallery.html">Gallery</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="about.html">About Us</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link active" href="contact.html">Contact</a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Page Header -->
+    <section class="page-header">
+        <div class="header-bg-overlay"></div>
+        <div class="container">
+            <div class="header-content">
+                <h1>Get In Touch</h1>
+                <p>We're here to help you with any questions about our organic products</p>
+                <div class="header-decoration">
+                    <div class="decoration-leaf">
+                        <i class="fas fa-seedling"></i>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- We're Here For You Section -->
+    <section class="customer-care">
+        <div class="container">
+            <div class="section-header">
+                <h2>We're Here For You</h2>
+                <p>Your satisfaction is our priority. Share your thoughts – we're always here to listen and improve.</p>
+            </div>
+
+            <div class="care-container">
+                <div class="feedback-form">
+                    <h3>Leave Your Feedback</h3>
+                    <form id="feedbackForm">
+                        <div class="form-group">
+                            <input type="text" id="feedbackName" placeholder="Your Name" required>
+                            <div class="error-message" id="feedbackNameError"></div>
+                        </div>
+                        <div class="form-group">
+                            <input type="email" id="feedbackEmail" placeholder="Your Email" required>
+                            <div class="error-message" id="feedbackEmailError"></div>
+                        </div>
+                        <div class="form-group">
+                            <textarea rows="5" id="feedbackMessage" placeholder="Your Message..." required></textarea>
+                            <div class="error-message" id="feedbackMessageError"></div>
+                        </div>
+                        <div class="success-message" id="feedbackSuccess">
+                            Thank you for your feedback! We appreciate your input.
+                        </div>
+                        <button type="submit" class="btn-primary">
+                            <i class="fas fa-paper-plane me-2"></i>Submit Feedback
+                        </button>
+                    </form>
+                </div>
+
+                <div class="contact-info">
+                    <h3>Contact Our Team</h3>
+                    <div class="contact-item">
+                        <i class="fas fa-phone"></i>
+                        <span>+92 300 1234567</span>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-envelope"></i>
+                        <span>info@starorganic.com</span>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <span>123 Green Street, Karachi, Pakistan</span>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-clock"></i>
+                        <span>Mon - Fri: 9am - 6pm</span>
+                    </div>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-whatsapp"></i></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Send Us a Message Section -->
+    <!-- <section class="message-section">
+        <div class="container">
+            <div class="section-header">
+                <h2>Send Us a Message</h2>
+                <p>Fill out the form below and we'll get back to you as soon as possible</p>
+            </div>
+
+            <div class="message-container">
+                <div class="contact-form-container">
+                    <form id="contactForm" class="contact-form">
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="firstName">First Name</label>
+                                <div class="input-icon">
+                                    <i class="fas fa-user"></i>
+                                </div>
+                                <input type="text" id="firstName" required>
+                                <div class="error-message" id="firstNameError"></div>
+                            </div>
+                            <div class="form-group">
+                                <label for="lastName">Last Name</label>
+                                <div class="input-icon">
+                                    <i class="fas fa-user"></i>
+                                </div>
+                                <input type="text" id="lastName" required>
+                                <div class="error-message" id="lastNameError"></div>
+                            </div>
+                        </div>
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="email">Email Address</label>
+                                <div class="input-icon">
+                                    <i class="fas fa-envelope"></i>
+                                </div>
+                                <input type="email" id="email" required>
+                                <div class="error-message" id="emailError"></div>
+                            </div>
+                            <div class="form-group">
+                                <label for="phone">Phone Number</label>
+                                <div class="input-icon">
+                                    <i class="fas fa-phone"></i>
+                                </div>
+                                <input type="tel" id="phone" required>
+                                <div class="error-message" id="phoneError"></div>
+                            </div>
+                        </div>
+                        <div class="form-group">
+                            <label for="subject">Subject</label>
+                            <div class="input-icon">
+                                <i class="fas fa-tag"></i>
+                            </div>
+                            <select id="subject" required>
+                                <option value="" disabled selected>Select a subject</option>
+                                <option value="general">General Inquiry</option>
+                                <option value="product">Product Information</option>
+                                <option value="order">Order Issue</option>
+                                <option value="feedback">Feedback</option>
+                                <option value="complaint">Complaint</option>
+                                <option value="other">Other</option>
+                            </select>
+                            <div class="error-message" id="subjectError"></div>
+                        </div>
+                        <div class="form-group">
+                            <label for="message">Your Message</label>
+                            <div class="input-icon textarea-icon">
+                                <i class="fas fa-comment-alt"></i>
+                            </div>
+                            <textarea id="message" required></textarea>
+                            <div class="error-message" id="messageError"></div>
+                        </div>
+                        <div class="success-message" id="contactSuccess">
+                            Thank you for your message! We'll get back to you soon.
+                        </div>
+                        <div class="form-actions">
+                            <button type="submit" class="submit-btn">
+                                <i class="fas fa-paper-plane me-2"></i>Send Message
+                            </button>
+                            <span class="form-note">
+                                <i class="fas fa-info-circle me-2"></i>We typically respond within 24 hours
+                            </span>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section> -->
+
+    <!-- FAQ Section -->
+    <section class="faq-section">
+        <div class="container">
+            <div class="section-header">
+                <h2>Frequently Asked Questions</h2>
+                <p>Find quick answers to common questions about our products and services</p>
+            </div>
+
+            <div class="faq-grid">
+                <div class="faq-item show">
+                    <div class="faq-question">
+                        <h4>How do I place an order?</h4>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>You can place an order through our website, by phone, or by visiting our store. Online orders require creating an account and selecting your preferred payment method.</p>
+                    </div>
+                </div>
+                <div class="faq-item show">
+                    <div class="faq-question">
+                        <h4>What is your return policy?</h4>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>We offer a 30-day return policy for unopened products in their original packaging. Perishable items cannot be returned unless they arrived damaged.</p>
+                    </div>
+                </div>
+                <div class="faq-item show">
+                    <div class="faq-question">
+                        <h4>Are your products certified organic?</h4>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Yes, all our products are certified organic by recognized certification bodies. We maintain strict quality control throughout our supply chain.</p>
+                    </div>
+                </div>
+                <div class="faq-item show">
+                    <div class="faq-question">
+                        <h4>Do you offer international shipping?</h4>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Currently, we only ship within Pakistan. We're working on expanding our delivery services to other countries in the near future.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Support Section -->
+    <section class="support-section">
+        <div class="container">
+            <div class="section-header">
+                <h2>Our Support Services</h2>
+                <p>We offer multiple ways to get the help you need</p>
+            </div>
+
+            <div class="support-grid">
+                <div class="support-card show">
+                    <div class="support-icon">
+                        <i class="fas fa-headset"></i>
+                    </div>
+                    <h4>24/7 Customer Support</h4>
+                    <p>Our dedicated support team is available around the clock to assist you with any questions or concerns.</p>
+                    <button class="btn-primary mt-3" id="supportBtn">Contact Support</button>
+                </div>
+                <div class="support-card show">
+                    <div class="support-icon">
+                        <i class="fas fa-shipping-fast"></i>
+                    </div>
+                    <h4>Delivery Tracking</h4>
+                    <p>Track your orders in real-time and get notifications about delivery status and estimated arrival times.</p>
+                    <button class="btn-primary mt-3" id="trackBtn">Track Order</button>
+                </div>
+                <div class="support-card show">
+                    <div class="support-icon">
+                        <i class="fas fa-user-cog"></i>
+                    </div>
+                    <h4>Account Assistance</h4>
+                    <p>Need help with your account, password reset, or profile updates? Our team is here to help.</p>
+                    <button class="btn-primary mt-3" id="accountBtn">Get Help</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Feedback Section -->
+    <section class="feedback-section">
+        <div class="container">
+            <div class="section-header">
+                <h2>Share Your Experience</h2>
+                <p>Help us improve by sharing your thoughts about our products and services</p>
+            </div>
+
+            <div class="feedback-options">
+                <div class="feedback-option show">
+                    <div class="feedback-icon">
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <h4>Rate Our Products</h4>
+                    <p>Tell us what you think about our organic products by rating them on our website.</p>
+                    <button class="feedback-btn rate-btn" id="rateBtn">
+                        <i class="fas fa-star me-2"></i>Rate Products
+                    </button>
+                </div>
+                <div class="feedback-option show">
+                    <div class="feedback-icon">
+                        <i class="fas fa-edit"></i>
+                    </div>
+                    <h4>Write a Review</h4>
+                    <p>Share your experience with others by writing a detailed review of our products.</p>
+                    <button class="feedback-btn review-btn" id="reviewBtn">
+                        <i class="fas fa-edit me-2"></i>Write Review
+                    </button>
+                </div>
+                <div class="feedback-option show">
+                    <div class="feedback-icon">
+                        <i class="fas fa-exclamation-triangle"></i>
+                    </div>
+                    <h4>Report an Issue</h4>
+                    <p>Encountered a problem? Let us know so we can fix it and improve your experience.</p>
+                    <button class="feedback-btn issue-btn" id="issueBtn">
+                        <i class="fas fa-exclamation-triangle me-2"></i>Report Issue
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Floating Feedback Button -->
+    <div class="floating-feedback">
+        <button class="feedback-float-btn" id="quickFeedbackBtn">
+            <i class="fas fa-comment-alt"></i>
+            <span>Quick Feedback</span>
+        </button>
+    </div>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h4>About STAR Organic</h4>
+                    <p>We are committed to providing the highest quality organic products while supporting sustainable farming practices and local communities.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <a href="index.html">Home</a>
+                    <a href="products.html">Products</a>
+                    <a href="gallery.html">Gallery</a>
+                    <a href="about.html">About Us</a>
+                    <a href="contact.html">Contact</a>
+                </div>
+                <div class="footer-section">
+                    <h4>Contact Info</h4>
+                    <p><i class="fas fa-map-marker-alt me-2"></i>123 Green Street, Karachi, Pakistan</p>
+                    <p><i class="fas fa-phone me-2"></i>+92 300 1234567</p>
+                    <p><i class="fas fa-envelope me-2"></i>info@starorganic.com</p>
+                    <p><i class="fas fa-clock me-2"></i>Mon - Fri: 9am - 6pm</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Newsletter</h4>
+                    <p>Subscribe to our newsletter for the latest updates and offers.</p>
+                    <form id="newsletterForm">
+                        <div class="form-group">
+                            <input type="email" placeholder="Your Email" required>
+                            <div class="error-message" id="newsletterError"></div>
+                        </div>
+                        <button type="submit" class="btn-primary mt-2">Subscribe</button>
+                    </form>
+                </div>
+            </div>
+            <div class="copyright">
+                <p>&copy; 2023 STAR Organic. All Rights Reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Back to Top Button -->
+    <button id="backToTop">
+        <i class="fas fa-chevron-up"></i>
+    </button>
+
+    <script>
+        // Form validation functions
+        function validateName(name) {
+            const nameRegex = /^[A-Za-z\s]+$/;
+            return nameRegex.test(name) && name.trim().length >= 2;
+        }
+
+        function validateEmail(email) {
+            const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+            return emailRegex.test(email);
+        }
+
+        function validatePhone(phone) {
+            const phoneRegex = /^[\+]?[0-9\s\-\(\)]{10,}$/;
+            return phoneRegex.test(phone);
+        }
+
+        function validateMessage(message) {
+            return message.trim().length >= 10;
+        }
+
+        function showError(elementId, message) {
+            const element = document.getElementById(elementId);
+            element.textContent = message;
+            element.parentElement.classList.add('error');
+        }
+
+        function clearError(elementId) {
+            const element = document.getElementById(elementId);
+            element.textContent = '';
+            element.parentElement.classList.remove('error');
+        }
+
+        function showSuccess(elementId) {
+            const element = document.getElementById(elementId);
+            element.style.display = 'block';
+            setTimeout(() => {
+                element.style.display = 'none';
+            }, 5000);
+        }
+
+        // Feedback Form Validation
+        document.getElementById('feedbackForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            
+            const name = document.getElementById('feedbackName').value;
+            const email = document.getElementById('feedbackEmail').value;
+            const message = document.getElementById('feedbackMessage').value;
+            
+            let isValid = true;
+            
+            // Validate name
+            if (!validateName(name)) {
+                showError('feedbackNameError', 'Please enter a valid name (letters only, at least 2 characters)');
+                isValid = false;
+            } else {
+                clearError('feedbackNameError');
+            }
+            
+            // Validate email
+            if (!validateEmail(email)) {
+                showError('feedbackEmailError', 'Please enter a valid email address');
+                isValid = false;
+            } else {
+                clearError('feedbackEmailError');
+            }
+            
+            // Validate message
+            if (!validateMessage(message)) {
+                showError('feedbackMessageError', 'Message must be at least 10 characters long');
+                isValid = false;
+            } else {
+                clearError('feedbackMessageError');
+            }
+            
+            if (isValid) {
+                // Form is valid, show success message
+                showSuccess('feedbackSuccess');
+                this.reset();
+                alert('Thank you for your feedback! We appreciate your input.');
+            }
+        });
+
+        // Contact Form Validation
+        document.getElementById('contactForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            
+            const firstName = document.getElementById('firstName').value;
+            const lastName = document.getElementById('lastName').value;
+            const email = document.getElementById('email').value;
+            const phone = document.getElementById('phone').value;
+            const subject = document.getElementById('subject').value;
+            const message = document.getElementById('message').value;
+            
+            let isValid = true;
+            
+            // Validate first name
+            if (!validateName(firstName)) {
+                showError('firstNameError', 'Please enter a valid first name (letters only, at least 2 characters)');
+                isValid = false;
+            } else {
+                clearError('firstNameError');
+            }
+            
+            // Validate last name
+            if (!validateName(lastName)) {
+                showError('lastNameError', 'Please enter a valid last name (letters only, at least 2 characters)');
+                isValid = false;
+            } else {
+                clearError('lastNameError');
+            }
+            
+            // Validate email
+            if (!validateEmail(email)) {
+                showError('emailError', 'Please enter a valid email address');
+                isValid = false;
+            } else {
+                clearError('emailError');
+            }
+            
+            // Validate phone
+            if (!validatePhone(phone)) {
+                showError('phoneError', 'Please enter a valid phone number');
+                isValid = false;
+            } else {
+                clearError('phoneError');
+            }
+            
+            // Validate subject
+            if (!subject) {
+                showError('subjectError', 'Please select a subject');
+                isValid = false;
+            } else {
+                clearError('subjectError');
+            }
+            
+            // Validate message
+            if (!validateMessage(message)) {
+                showError('messageError', 'Message must be at least 10 characters long');
+                isValid = false;
+            } else {
+                clearError('messageError');
+            }
+            
+            if (isValid) {
+                // Form is valid, show success message
+                showSuccess('contactSuccess');
+                this.reset();
+                alert('Thank you for your message! We will get back to you soon.');
+            }
+        });
+
+        // Newsletter Form Validation
+        document.getElementById('newsletterForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            
+            const email = this.querySelector('input[type="email"]').value;
+            
+            if (!validateEmail(email)) {
+                showError('newsletterError', 'Please enter a valid email address');
+                return;
+            } else {
+                clearError('newsletterError');
+            }
+            
+            // Form is valid
+            alert('Thank you for subscribing to our newsletter!');
+            this.reset();
+        });
+
+        // Form field focus effects
+        document.querySelectorAll('.form-group input, .form-group textarea, .form-group select').forEach(field => {
+            field.addEventListener('focus', function() {
+                this.parentElement.classList.add('focused');
+            });
+            
+            field.addEventListener('blur', function() {
+                if (!this.value) {
+                    this.parentElement.classList.remove('focused');
+                }
+            });
+        });
+
+        // FAQ functionality
+        document.querySelectorAll('.faq-question').forEach(question => {
+            question.addEventListener('click', function() {
+                const answer = this.nextElementSibling;
+                const icon = this.querySelector('i');
+                
+                if (answer.classList.contains('active')) {
+                    answer.classList.remove('active');
+                    icon.classList.remove('fa-chevron-up');
+                    icon.classList.add('fa-chevron-down');
+                } else {
+                    // Close all other open FAQs
+                    document.querySelectorAll('.faq-answer').forEach(ans => {
+                        ans.classList.remove('active');
+                    });
+                    document.querySelectorAll('.faq-question i').forEach(icn => {
+                        icn.classList.remove('fa-chevron-up');
+                        icn.classList.add('fa-chevron-down');
+                    });
+                    
+                    // Open this FAQ
+                    answer.classList.add('active');
+                    icon.classList.remove('fa-chevron-down');
+                    icon.classList.add('fa-chevron-up');
+                }
+            });
+        });
+
+        // Button functionality
+        document.getElementById('supportBtn').addEventListener('click', function() {
+            alert('Our customer support team is available 24/7. Please call +92 300 1234567 or email support@starorganic.com');
+        });
+
+        document.getElementById('trackBtn').addEventListener('click', function() {
+            alert('Please enter your order number to track your delivery:');
+        });
+
+        document.getElementById('accountBtn').addEventListener('click', function() {
+            alert('For account assistance, please contact our support team at support@starorganic.com');
+        });
+
+        document.getElementById('rateBtn').addEventListener('click', function() {
+            alert('Thank you for your interest in rating our products! You will be redirected to our product rating page.');
+        });
+
+        document.getElementById('reviewBtn').addEventListener('click', function() {
+            alert('Thank you for your interest in writing a review! You will be redirected to our review page.');
+        });
+
+        document.getElementById('issueBtn').addEventListener('click', function() {
+            alert('We\'re sorry you\'re experiencing an issue. Please provide details so we can help resolve it.');
+        });
+
+        document.getElementById('quickFeedbackBtn').addEventListener('click', function() {
+            alert('Thank you for your feedback! We appreciate your input.');
+        });
+
+        // Back to top button
+        const backToTopBtn = document.getElementById('backToTop');
+        
+        window.addEventListener('scroll', function() {
+            if (window.pageYOffset > 300) {
+                backToTopBtn.style.display = 'block';
+            } else {
+                backToTopBtn.style.display = 'none';
+            }
+        });
+        
+        backToTopBtn.addEventListener('click', function() {
+            window.scrollTo({
+                top: 0,
+                behavior: 'smooth'
+            });
+        });
+
+        // Scroll animations
+        window.addEventListener('scroll', function() {
+            const scrollPosition = window.scrollY;
+            const windowHeight = window.innerHeight;
+            
+            document.querySelectorAll('.faq-item, .support-card, .feedback-option').forEach(element => {
+                const elementPosition = element.getBoundingClientRect().top + scrollPosition;
+                
+                if (scrollPosition + windowHeight > elementPosition + 100) {
+                    element.classList.add('show');
+                }
+            });
+        });
+
+        // Initialize scroll animations on page load
+        window.dispatchEvent(new Event('scroll'));
+    </script>
+</body>
+
+</html>

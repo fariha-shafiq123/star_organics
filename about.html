@@ -1,0 +1,574 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Us - STAR Organic</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@600;700&family=Roboto:wght@400;500&display=swap"
+        rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+   <link rel="stylesheet" href="css/about.css">
+</head>
+
+<body>
+    <!-- Toast Notification Container -->
+    <div class="toast-container" id="toastContainer"></div>
+
+    <!-- Background Pattern from Gallery -->
+    <div class="background-pattern"></div>
+
+    <!-- Floating Animation Elements -->
+    <div class="floating-elements">
+        <div class="floating-element"><i class="fas fa-leaf"></i></div>
+        <div class="floating-element"><i class="fas fa-seedling"></i></div>
+        <div class="floating-element"><i class="fas fa-spa"></i></div>
+        <div class="floating-element"><i class="fas fa-apple-alt"></i></div>
+        <div class="floating-element"><i class="fas fa-carrot"></i></div>
+    </div>
+
+    <!-- Navbar -->
+    <header>
+        <nav class="navbar navbar-expand-lg fixed-top">
+            <div class="container">
+                <a class="navbar-brand" href="index.html">
+                    <i class="fas fa-leaf me-2"></i>STAR Organic
+                </a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
+                    aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse justify-content-end" id="navbarNav">
+                    <ul class="navbar-nav">
+                        <li class="nav-item">
+                            <a class="nav-link" href="index.html">Home</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="products.html">Products</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="gallery.html">Gallery</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link active" href="about.html">About Us</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="contact.html">Contact</a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Page Header with Gallery Design -->
+    <section class="page-header">
+        <div class="header-bg-overlay"></div>
+        <div class="container">
+            <div class="header-content">
+                <h1>Our Organic Journey</h1>
+                <p>Building trust since 1988 – delivering nature's goodness with care and commitment to quality.</p>
+                <div class="header-decoration">
+                    <div class="decoration-leaf">
+                        <i class="fas fa-leaf"></i>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Story Section -->
+    <section class="story-section">
+        <div class="container">
+            <div class="section-header">
+                <h2>Our Story</h2>
+                <p>From humble beginnings to becoming a trusted name in organic products</p>
+            </div>
+
+            <div class="story-content">
+                <div class="story-image">
+                    <img src="https://images.unsplash.com/photo-1574323347407-f5e1ad6d020b?ixlib=rb-4.0.3&auto=format&fit=crop&w=1000&q=80"
+                        alt="Our Organic Farm">
+                </div>
+                <div class="story-text">
+                    <h3>Our Legacy</h3>
+                    <p>Star Organic farm was founded in 1988 with a mission to bring pure, organic, and natural products
+                        to households around the globe. With decades of dedication, we have built strong relationships
+                        with farmers and communities to ensure sustainability and quality at every step.</p>
+                    <div class="stats">
+                        <div class="stat-item">
+                            <span class="stat-number">35+</span>
+                            <span class="stat-label">Years of Excellence</span>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-number">500+</span>
+                            <span class="stat-label">Happy Farmers</span>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-number">50K+</span>
+                            <span class="stat-label">Satisfied Families</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Mission & Vision -->
+    <section class="mission-vision">
+        <div class="container">
+            <div class="mv-grid">
+                <div class="mv-card mission">
+                    <div class="mv-icon">
+                        <i class="fas fa-bullseye"></i>
+                    </div>
+                    <h3>Our Mission</h3>
+                    <p>Our mission is simple – deliver the purest and healthiest organic products while empowering local
+                        farmers and protecting the environment. We aim to redefine the way the world consumes food by
+                        making organic affordable and accessible.</p>
+                    <ul>
+                        <li><i class="fas fa-check"></i> 100% Organic Certification</li>
+                        <li><i class="fas fa-check"></i> Sustainable Farming Practices</li>
+                        <li><i class="fas fa-check"></i> Fair Trade with Farmers</li>
+                    </ul>
+                    <button class="btn-primary mt-3" id="missionBtn">Learn More</button>
+                </div>
+
+                <div class="mv-card vision">
+                    <div class="mv-icon">
+                        <i class="fas fa-eye"></i>
+                    </div>
+                    <h3>Our Vision</h3>
+                    <p>We envision a world where every kitchen is filled with wholesome, chemical-free, and sustainably
+                        sourced food. Our vision is to become the most trusted global leader in organic products – where
+                        trust meets taste and quality.</p>
+                    <ul>
+                        <li><i class="fas fa-check"></i> Global Organic Leadership</li>
+                        <li><i class="fas fa-check"></i> Zero Carbon Footprint</li>
+                        <li><i class="fas fa-check"></i> Community Empowerment</li>
+                    </ul>
+                    <button class="btn-primary mt-3" id="visionBtn">Our Goals</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Values Section -->
+    <section class="values-section">
+        <div class="container">
+            <div class="section-header">
+                <h2>Our Values</h2>
+                <p>The principles that guide everything we do</p>
+            </div>
+
+            <div class="values-grid">
+                <div class="value-card">
+                    <div class="value-icon">
+                        <i class="fas fa-seedling"></i>
+                    </div>
+                    <h4>Purity</h4>
+                    <p>We guarantee 100% organic products with no artificial additives or preservatives.</p>
+                    <button class="btn-primary mt-3" id="purityBtn">Learn More</button>
+                </div>
+
+                <div class="value-card">
+                    <div class="value-icon">
+                        <i class="fas fa-handshake"></i>
+                    </div>
+                    <h4>Trust</h4>
+                    <p>Building lasting relationships with our customers through transparency and reliability.</p>
+                    <button class="btn-primary mt-3" id="trustBtn">Our Promise</button>
+                </div>
+
+                <div class="value-card">
+                    <div class="value-icon">
+                        <i class="fas fa-recycle"></i>
+                    </div>
+                    <h4>Sustainability</h4>
+                    <p>Committed to eco-friendly practices that protect our planet for future generations.</p>
+                    <button class="btn-primary mt-3" id="sustainabilityBtn">Our Practices</button>
+                </div>
+
+                <div class="value-card">
+                    <div class="value-icon">
+                        <i class="fas fa-heart"></i>
+                    </div>
+                    <h4>Quality</h4>
+                    <p>Never compromising on the quality and freshness of our organic products.</p>
+                    <button class="btn-primary mt-3" id="qualityBtn">Quality Standards</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Team Section -->
+    <section class="team-section">
+        <div class="container">
+            <div class="section-header">
+                <h2>Meet Our Founders</h2>
+                <p>The passionate individuals behind STAR Organic</p>
+            </div>
+
+            <div class="team-grid">
+                <div class="team-card">
+                    <div class="team-image">
+                        <img src="https://images.unsplash.com/photo-1560250097-0b93528c311a?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80"
+                            alt="Founder">
+                    </div>
+                    <div class="team-info">
+                        <h4>Ahmed Khan</h4>
+                        <span class="team-role">Founder & CEO</span>
+                        <p>With over 35 years of experience in organic farming, Ahmed leads our mission with passion and
+                            dedication.</p>
+                        <button class="btn-primary mt-3" id="ahmedBtn">Contact Ahmed</button>
+                    </div>
+                </div>
+
+                <div class="team-card">
+                    <div class="team-image">
+                        <img src="https://images.unsplash.com/photo-1580489944761-15a19d654956?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80"
+                            alt="Co-Founder">
+                    </div>
+                    <div class="team-info">
+                        <h4>Fatima Ahmed</h4>
+                        <span class="team-role">Co-Founder & COO</span>
+                        <p>Fatima ensures our operations maintain the highest standards of quality and sustainability.
+                        </p>
+                        <button class="btn-primary mt-3" id="fatimaBtn">Contact Fatima</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Customer Care Section -->
+    <section class="customer-care">
+        <div class="container">
+            <div class="section-header">
+                <h2>We're Here For You</h2>
+                <p>Your satisfaction is our priority. Share your thoughts – we're always here to listen and improve.</p>
+            </div>
+
+            <div class="care-container">
+                <div class="feedback-form">
+                    <h3>Leave Your Feedback</h3>
+                    <form id="feedbackForm">
+                        <div class="form-group">
+                            <input type="text" id="feedbackName" placeholder="Your Name" required>
+                            <div class="error-message" id="feedbackNameError"></div>
+                        </div>
+                        <div class="form-group">
+                            <input type="email" id="feedbackEmail" placeholder="Your Email" required>
+                            <div class="error-message" id="feedbackEmailError"></div>
+                        </div>
+                        <div class="form-group">
+                            <textarea rows="5" id="feedbackMessage" placeholder="Your Message..." required></textarea>
+                            <div class="error-message" id="feedbackMessageError"></div>
+                        </div>
+                        <button type="submit" class="btn-primary">
+                            <i class="fas fa-paper-plane me-2"></i>Submit Feedback
+                        </button>
+                    </form>
+                </div>
+
+                <div class="contact-info">
+                    <h3>Contact Our Team</h3>
+                    <div class="contact-item">
+                        <i class="fas fa-phone"></i>
+                        <span>+92 300 1234567</span>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-envelope"></i>
+                        <span>info@starorganic.com</span>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <span>123 Organic Street, Green City</span>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-clock"></i>
+                        <span>Mon-Sat: 9AM-6PM</span>
+                    </div>
+
+                    <div class="social-links">
+                        <a href="#" id="facebookBtn"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" id="instagramBtn"><i class="fab fa-instagram"></i></a>
+                        <a href="#" id="twitterBtn"><i class="fab fa-twitter"></i></a>
+                        <a href="#" id="pinterestBtn"><i class="fab fa-pinterest"></i></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-content">
+            <div class="footer-section">
+                <h4>STAR Organic</h4>
+                <p>Providing pure, natural, and organic products for a healthier lifestyle since 1988. Our commitment is
+                    to quality and sustainability.</p>
+                <div class="social-links">
+                    <a href="#"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                    <a href="#"><i class="fab fa-twitter"></i></a>
+                    <a href="#"><i class="fab fa-pinterest"></i></a>
+                </div>
+            </div>
+            <div class="footer-section">
+                <h4>Quick Links</h4>
+                <a href="index.html">Home</a>
+                <a href="products.html">Products</a>
+                <a href="about.html">About Us</a>
+                <a href="contact.html">Contact</a>
+                <a href="gallery.html">Gallery</a>
+            </div>
+            <div class="footer-section">
+                <h4>Customer Service</h4>
+                <a href="#" id="shippingBtn">Shipping Policy</a>
+                <a href="#" id="returnBtn">Return Policy</a>
+                <a href="#" id="faqBtn">FAQ</a>
+                <a href="#" id="privacyBtn">Privacy Policy</a>
+                <a href="#" id="termsBtn">Terms & Conditions</a>
+            </div>
+            <div class="footer-section">
+                <h4>Contact Us</h4>
+                <p><i class="fas fa-map-marker-alt me-2"></i>123 Organic Street, Green City</p>
+                <p><i class="fas fa-phone me-2"></i>+1 (555) 123-4567</p>
+                <p><i class="fas fa-envelope me-2"></i>info@starorganic.com</p>
+                <p><i class="fas fa-clock me-2"></i>Mon-Sat: 9AM-6PM</p>
+            </div>
+        </div>
+        <div class="copyright">
+            <p>&copy; 2025 STAR Organic. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <!-- Back to Top Button -->
+    <button id="backToTop">
+        <i class="fas fa-chevron-up"></i>
+    </button>
+
+    <script>
+        // Toast notification function
+        function showToast(message, type = 'success') {
+            const toastContainer = document.getElementById('toastContainer');
+            const toast = document.createElement('div');
+            toast.className = `toast ${type}`;
+            toast.innerHTML = `
+                <i class="fas fa-${type === 'success' ? 'check-circle' : type === 'error' ? 'exclamation-circle' : 'info-circle'}"></i>
+                <span>${message}</span>
+            `;
+            
+            toastContainer.appendChild(toast);
+            
+            // Show toast
+            setTimeout(() => {
+                toast.classList.add('show');
+            }, 100);
+            
+            // Hide and remove toast after 3 seconds
+            setTimeout(() => {
+                toast.classList.remove('show');
+                setTimeout(() => {
+                    toastContainer.removeChild(toast);
+                }, 300);
+            }, 3000);
+        }
+
+        // Form validation functions
+        function validateName(name) {
+            const nameRegex = /^[A-Za-z\s]+$/;
+            return nameRegex.test(name) && name.trim().length >= 2;
+        }
+
+        function validateEmail(email) {
+            const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+            return emailRegex.test(email);
+        }
+
+        function validateMessage(message) {
+            return message.trim().length >= 10;
+        }
+
+        function showError(elementId, message) {
+            const element = document.getElementById(elementId);
+            element.textContent = message;
+            element.parentElement.classList.add('error');
+        }
+
+        function clearError(elementId) {
+            const element = document.getElementById(elementId);
+            element.textContent = '';
+            element.parentElement.classList.remove('error');
+        }
+
+        // Feedback Form Validation
+        document.getElementById('feedbackForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            
+            const name = document.getElementById('feedbackName').value;
+            const email = document.getElementById('feedbackEmail').value;
+            const message = document.getElementById('feedbackMessage').value;
+            
+            let isValid = true;
+            
+            // Validate name
+            if (!validateName(name)) {
+                showError('feedbackNameError', 'Please enter a valid name (letters only, at least 2 characters)');
+                isValid = false;
+            } else {
+                clearError('feedbackNameError');
+            }
+            
+            // Validate email
+            if (!validateEmail(email)) {
+                showError('feedbackEmailError', 'Please enter a valid email address');
+                isValid = false;
+            } else {
+                clearError('feedbackEmailError');
+            }
+            
+            // Validate message
+            if (!validateMessage(message)) {
+                showError('feedbackMessageError', 'Message must be at least 10 characters long');
+                isValid = false;
+            } else {
+                clearError('feedbackMessageError');
+            }
+            
+            if (isValid) {
+                // Form is valid, show success message
+                showToast('Thank you for your feedback! We appreciate your input.');
+                this.reset();
+            }
+        });
+
+        // Button functionality with toast notifications
+        document.getElementById('missionBtn').addEventListener('click', function() {
+            showToast('Learn more about our mission to deliver pure organic products worldwide.');
+        });
+
+        document.getElementById('visionBtn').addEventListener('click', function() {
+            showToast('Discover our vision for a healthier, more sustainable future.');
+        });
+
+        document.getElementById('purityBtn').addEventListener('click', function() {
+            showToast('Our commitment to 100% organic purity and natural ingredients.');
+        });
+
+        document.getElementById('trustBtn').addEventListener('click', function() {
+            showToast('Building lasting relationships through transparency and reliability.');
+        });
+
+        document.getElementById('sustainabilityBtn').addEventListener('click', function() {
+            showToast('Learn about our eco-friendly practices and sustainability initiatives.');
+        });
+
+        document.getElementById('qualityBtn').addEventListener('click', function() {
+            showToast('Our uncompromising standards for quality and freshness.');
+        });
+
+        document.getElementById('ahmedBtn').addEventListener('click', function() {
+            showToast('Contact Ahmed Khan, our Founder & CEO with 35+ years of experience.');
+        });
+
+        document.getElementById('fatimaBtn').addEventListener('click', function() {
+            showToast('Contact Fatima Ahmed, our Co-Founder & COO for operational excellence.');
+        });
+
+        // Social media buttons
+        document.getElementById('facebookBtn').addEventListener('click', function(e) {
+            e.preventDefault();
+            showToast('Visit our Facebook page for the latest updates and community news.');
+        });
+
+        document.getElementById('instagramBtn').addEventListener('click', function(e) {
+            e.preventDefault();
+            showToast('Follow us on Instagram for beautiful organic lifestyle content.');
+        });
+
+        document.getElementById('twitterBtn').addEventListener('click', function(e) {
+            e.preventDefault();
+            showToast('Connect with us on Twitter for industry insights and announcements.');
+        });
+
+        document.getElementById('pinterestBtn').addEventListener('click', function(e) {
+            e.preventDefault();
+            showToast('Explore our Pinterest boards for organic recipes and inspiration.');
+        });
+
+        // Footer links
+        document.getElementById('shippingBtn').addEventListener('click', function(e) {
+            e.preventDefault();
+            showToast('View our shipping policy for delivery information and timelines.');
+        });
+
+        document.getElementById('returnBtn').addEventListener('click', function(e) {
+            e.preventDefault();
+            showToast('Learn about our hassle-free return policy and procedures.');
+        });
+
+        document.getElementById('faqBtn').addEventListener('click', function(e) {
+            e.preventDefault();
+            showToast('Browse our frequently asked questions for quick answers.');
+        });
+
+        document.getElementById('privacyBtn').addEventListener('click', function(e) {
+            e.preventDefault();
+            showToast('Review our privacy policy and data protection practices.');
+        });
+
+        document.getElementById('termsBtn').addEventListener('click', function(e) {
+            e.preventDefault();
+            showToast('Read our terms and conditions for service usage guidelines.');
+        });
+
+        // Animation for elements on scroll
+        const cards = document.querySelectorAll('.value-card, .team-card, .mv-card, .stat-item');
+
+        function checkScroll() {
+            cards.forEach(card => {
+                const rect = card.getBoundingClientRect();
+                if (rect.top < window.innerHeight - 100) {
+                    card.classList.add('show');
+                }
+            });
+        }
+
+        window.addEventListener('scroll', checkScroll);
+        window.addEventListener('load', checkScroll);
+
+        // Back to Top button
+        const backToTop = document.getElementById('backToTop');
+        window.addEventListener('scroll', () => {
+            if (window.scrollY > 300) {
+                backToTop.style.display = 'block';
+            } else {
+                backToTop.style.display = 'none';
+            }
+        });
+        backToTop.addEventListener('click', () => {
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+        });
+
+        // Navbar scroll effect
+        window.addEventListener('scroll', () => {
+            const navbar = document.querySelector('.navbar');
+            if (window.scrollY > 50) {
+                navbar.style.padding = '10px 0';
+                navbar.style.boxShadow = '0 4px 12px rgba(0, 0, 0, 0.1)';
+            } else {
+                navbar.style.padding = '15px 0';
+                navbar.style.boxShadow = '0 2px 10px rgba(0, 0, 0, 0.1)';
+            }
+        });
+
+        // Initialize animations
+        checkScroll();
+    </script>
+</body>
+
+</html>

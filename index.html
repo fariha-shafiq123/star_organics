@@ -1,0 +1,1869 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>STAR Organic - Pure Organic Goodness</title>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700;800&family=Roboto:wght@400;500&display=swap"
+    rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link rel="stylesheet" href="css/index.css">
+</head>
+
+<body>
+  <!-- Brand Intro Section -->
+  <div class="brand-intro" id="brandIntro">
+    <!-- Skip Button -->
+    <button class="skip-btn" id="skipIntro">
+      <span>Skip Intro</span>
+      <i class="fas fa-forward"></i>
+    </button>
+
+    <div class="intro-background">
+      <div class="floating-orb orb-1"></div>
+      <div class="floating-orb orb-2"></div>
+      <div class="floating-orb orb-3"></div>
+      <div class="particle-system" id="particleSystem"></div>
+    </div>
+
+    <div class="nature-elements">
+      <div class="nature-element"><i class="fas fa-leaf"></i></div>
+      <div class="nature-element"><i class="fas fa-seedling"></i></div>
+      <div class="nature-element"><i class="fas fa-apple-alt"></i></div>
+      <div class="nature-element"><i class="fas fa-spa"></i></div>
+      <div class="nature-element"><i class="fas fa-pepper-hot"></i></div>
+      <div class="nature-element"><i class="fas fa-wheat"></i></div>
+    </div>
+
+    <div class="central-logo">
+      <i class="fas fa-leaf logo-icon"></i>
+      <div class="logo-text">STAR ORGANIC</div>
+    </div>
+
+    <p class="brand-tagline">Welcome to Nature's Purest Goodness - Where Health Meets Flavor</p>
+
+    <div class="intro-buttons">
+      <button class="intro-btn" id="enterSite">Shop Now</button>
+      <button class="intro-btn secondary" id="discoverMore">Discover More</button>
+    </div>
+  </div>
+
+  <!-- Login Modal -->
+  <div class="auth-modal" id="loginModal">
+    <div class="auth-modal-content">
+      <div class="auth-header">
+        <h3>Welcome Back</h3>
+        <p>Sign in to your account to continue shopping</p>
+        <button class="close-auth" id="closeLogin">&times;</button>
+      </div>
+      <form class="auth-form" id="loginForm">
+        <div class="form-group">
+          <label for="loginEmail">Email Address</label>
+          <div class="input-with-icon">
+            <i class="fas fa-envelope"></i>
+            <input type="email" id="loginEmail" placeholder="Enter your email" required>
+          </div>
+        </div>
+        <div class="form-group">
+          <label for="loginPassword">Password</label>
+          <div class="input-with-icon">
+            <i class="fas fa-lock"></i>
+            <input type="password" id="loginPassword" placeholder="Enter your password" required>
+            <button type="button" class="toggle-password" id="toggleLoginPassword">
+              <i class="fas fa-eye"></i>
+            </button>
+          </div>
+        </div>
+        <div class="form-options">
+          <label class="remember-me">
+            <input type="checkbox" id="rememberMe">
+            <span class="checkmark"></span>
+            Remember me
+          </label>
+          <a href="#" class="forgot-password">Forgot Password?</a>
+        </div>
+        <button type="submit" class="auth-btn">Sign In</button>
+        <div class="auth-divider">
+          <span>or continue with</span>
+        </div>
+        <div class="social-auth">
+          <button type="button" class="social-btn google-btn" id="googleLogin">
+            <i class="fab fa-google"></i>
+            Google
+          </button>
+          <button type="button" class="social-btn facebook-btn" id="facebookLogin">
+            <i class="fab fa-facebook-f"></i>
+            Facebook
+          </button>
+        </div>
+        <div class="auth-footer">
+          <p>Don't have an account? <a href="#" id="switchToSignup">Sign Up</a></p>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <!-- Signup Modal -->
+  <div class="auth-modal" id="signupModal">
+    <div class="auth-modal-content">
+      <div class="auth-header">
+        <h3>Create Account</h3>
+        <p>Join STAR ORGANIC for exclusive offers and faster checkout</p>
+        <button class="close-auth" id="closeSignup">&times;</button>
+      </div>
+      <form class="auth-form" id="signupForm">
+        <div class="form-row">
+          <div class="form-group">
+            <label for="firstName">First Name</label>
+            <div class="input-with-icon">
+              <i class="fas fa-user"></i>
+              <input type="text" id="firstName" placeholder="First name" required>
+            </div>
+          </div>
+          <div class="form-group">
+            <label for="lastName">Last Name</label>
+            <div class="input-with-icon">
+              <i class="fas fa-user"></i>
+              <input type="text" id="lastName" placeholder="Last name" required>
+            </div>
+          </div>
+        </div>
+        <div class="form-group">
+          <label for="signupEmail">Email Address</label>
+          <div class="input-with-icon">
+            <i class="fas fa-envelope"></i>
+            <input type="email" id="signupEmail" placeholder="Enter your email" required>
+          </div>
+        </div>
+        <div class="form-group">
+          <label for="signupPassword">Password</label>
+          <div class="input-with-icon">
+            <i class="fas fa-lock"></i>
+            <input type="password" id="signupPassword" placeholder="Create a password" required>
+            <button type="button" class="toggle-password" id="toggleSignupPassword">
+              <i class="fas fa-eye"></i>
+            </button>
+          </div>
+          <div class="password-strength">
+            <div class="strength-meter">
+              <div class="strength-bar"></div>
+            </div>
+            <div class="strength-text">Password strength: <span>Weak</span></div>
+          </div>
+        </div>
+        <div class="form-group">
+          <label for="confirmPassword">Confirm Password</label>
+          <div class="input-with-icon">
+            <i class="fas fa-lock"></i>
+            <input type="password" id="confirmPassword" placeholder="Confirm your password" required>
+          </div>
+        </div>
+        <div class="form-options">
+          <label class="terms-agree">
+            <input type="checkbox" id="agreeTerms" required>
+            <span class="checkmark"></span>
+            I agree to the <a href="terms.html">Terms of Service</a> and <a href="privacy.html">Privacy Policy</a>
+          </label>
+        </div>
+        <button type="submit" class="auth-btn">Create Account</button>
+        <div class="auth-divider">
+          <span>or sign up with</span>
+        </div>
+        <div class="social-auth">
+          <button type="button" class="social-btn google-btn" id="googleSignup">
+            <i class="fab fa-google"></i>
+            Google
+          </button>
+          <button type="button" class="social-btn facebook-btn" id="facebookSignup">
+            <i class="fab fa-facebook-f"></i>
+            Facebook
+          </button>
+        </div>
+        <div class="auth-footer">
+          <p>Already have an account? <a href="#" id="switchToLogin">Sign In</a></p>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <!-- User Menu (Shown when logged in) -->
+  <div class="user-menu" id="userMenu">
+    <div class="user-menu-content">
+      <div class="user-info">
+        <div class="user-avatar">
+          <i class="fas fa-user-circle"></i>
+        </div>
+        <div class="user-details">
+          <div class="user-name" id="userDisplayName">John Doe</div>
+          <div class="user-email" id="userDisplayEmail">john@example.com</div>
+        </div>
+      </div>
+      <div class="user-menu-links">
+        <a href="#" class="user-menu-link" id="profileLink">
+          <i class="fas fa-user"></i>
+          My Profile
+        </a>
+        <a href="#" class="user-menu-link" id="ordersLink">
+          <i class="fas fa-shopping-bag"></i>
+          My Orders
+        </a>
+        <a href="#" class="user-menu-link" id="wishlistLink">
+          <i class="fas fa-heart"></i>
+          Wishlist
+        </a>
+        <a href="#" class="user-menu-link" id="settingsLink">
+          <i class="fas fa-cog"></i>
+          Account Settings
+        </a>
+        <div class="user-menu-divider"></div>
+        <a href="#" class="user-menu-link" id="logoutBtn">
+          <i class="fas fa-sign-out-alt"></i>
+          Sign Out
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Profile Page (Hidden by default) -->
+  <div class="profile-container" id="profilePage" style="display: none;">
+    <div class="profile-header">
+      <h1>My Account</h1>
+      <p>Manage your profile, orders, and preferences</p>
+    </div>
+    <div class="profile-content">
+      <div class="profile-sidebar">
+        <div class="profile-avatar">
+          <div class="profile-avatar-img">
+            <i class="fas fa-user-circle"></i>
+          </div>
+          <h3 id="profileUserName">John Doe</h3>
+          <p id="profileUserEmail">john@example.com</p>
+        </div>
+        <nav class="profile-nav">
+          <a href="#" class="profile-nav-link active" data-section="profile">My Profile</a>
+          <a href="#" class="profile-nav-link" data-section="orders">My Orders</a>
+          <a href="#" class="profile-nav-link" data-section="wishlist">Wishlist</a>
+          <a href="#" class="profile-nav-link" data-section="settings">Account Settings</a>
+        </nav>
+      </div>
+      <div class="profile-main">
+        <!-- Profile Section -->
+        <div class="profile-section active" id="profileSection">
+          <h2>Personal Information</h2>
+          <form id="profileForm">
+            <div class="form-grid">
+              <div class="form-group">
+                <label for="profileFirstName">First Name</label>
+                <input type="text" id="profileFirstName" value="John" required>
+              </div>
+              <div class="form-group">
+                <label for="profileLastName">Last Name</label>
+                <input type="text" id="profileLastName" value="Doe" required>
+              </div>
+              <div class="form-group">
+                <label for="profileEmail">Email Address</label>
+                <input type="email" id="profileEmail" value="john@example.com" required>
+              </div>
+              <div class="form-group">
+                <label for="profilePhone">Phone Number</label>
+                <input type="tel" id="profilePhone" value="+1 (555) 123-4567">
+              </div>
+            </div>
+            <div class="form-group">
+              <label for="profileAddress">Address</label>
+              <textarea id="profileAddress" rows="3">123 Organic Street, Green City</textarea>
+            </div>
+            <div class="form-actions">
+              <button type="submit" class="auth-btn">Save Changes</button>
+              <button type="button" class="btn-secondary" id="cancelProfile">Cancel</button>
+            </div>
+          </form>
+        </div>
+
+        <!-- Orders Section -->
+        <div class="profile-section" id="ordersSection">
+          <h2>My Orders</h2>
+          <div class="orders-list" id="ordersList">
+            <!-- Orders will be dynamically added here -->
+          </div>
+          <div class="empty-state" id="emptyOrders" style="display: none;">
+            <i class="fas fa-shopping-bag"></i>
+            <h3>No Orders Yet</h3>
+            <p>You haven't placed any orders. Start shopping to see your orders here.</p>
+            <a href="products.html" class="btn-primary" style="margin-top: 20px;">Start Shopping</a>
+          </div>
+        </div>
+
+        <!-- Wishlist Section -->
+        <div class="profile-section" id="wishlistSection">
+          <h2>My Wishlist</h2>
+          <div class="wishlist-grid" id="wishlistGrid">
+            <!-- Wishlist items will be dynamically added here -->
+          </div>
+          <div class="empty-state" id="emptyWishlist" style="display: none;">
+            <i class="fas fa-heart"></i>
+            <h3>Your Wishlist is Empty</h3>
+            <p>Save your favorite items to your wishlist for easy access later.</p>
+            <a href="products.html" class="btn-primary" style="margin-top: 20px;">Browse Products</a>
+          </div>
+        </div>
+
+        <!-- Settings Section -->
+        <div class="profile-section" id="settingsSection">
+          <h2>Account Settings</h2>
+          <form id="settingsForm">
+            <div class="form-group">
+              <label for="settingsNotifications">Email Notifications</label>
+              <div class="form-options">
+                <label class="remember-me">
+                  <input type="checkbox" id="settingsNotifications" checked>
+                  <span class="checkmark"></span>
+                  Receive promotional emails and updates
+                </label>
+              </div>
+            </div>
+            <div class="form-group">
+              <label for="settingsNewsletter">Newsletter</label>
+              <div class="form-options">
+                <label class="remember-me">
+                  <input type="checkbox" id="settingsNewsletter" checked>
+                  <span class="checkmark"></span>
+                  Subscribe to our weekly newsletter
+                </label>
+              </div>
+            </div>
+            <h3 style="margin-top: 30px;">Change Password</h3>
+            <div class="form-group">
+              <label for="currentPassword">Current Password</label>
+              <input type="password" id="currentPassword">
+            </div>
+            <div class="form-group">
+              <label for="newPassword">New Password</label>
+              <input type="password" id="newPassword">
+            </div>
+            <div class="form-group">
+              <label for="confirmNewPassword">Confirm New Password</label>
+              <input type="password" id="confirmNewPassword">
+            </div>
+            <div class="form-actions">
+              <button type="submit" class="auth-btn">Save Settings</button>
+            </div>
+          </form>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Search Modal -->
+  <div class="search-modal" id="searchModal">
+    <div class="search-modal-content">
+      <div class="search-header">
+        <h3>Search Our Products</h3>
+        <button class="close-search" id="closeSearch">&times;</button>
+      </div>
+      <div class="search-input-container">
+        <input type="text" class="search-input" id="searchInput" placeholder="Search for organic products...">
+      </div>
+      <div class="search-results" id="searchResults">
+        <div class="popular-products-title" id="popularProductsTitle">Popular Products</div>
+        <div class="search-product-grid" id="popularProductsGrid">
+          <!-- Popular products will be dynamically added here -->
+        </div>
+        <div id="searchResultsContainer">
+          <!-- Search results will appear here -->
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Dynamic Background -->
+  <div class="dynamic-bg" id="dynamicBg"></div>
+
+  <!-- Navbar -->
+  <header>
+    <nav class="navbar navbar-expand-lg fixed-top">
+      <div class="container">
+        <a class="navbar-brand" href="index.html">
+          <i class="fas fa-leaf me-2"></i>STAR ORGANIC
+        </a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
+          aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse justify-content-end" id="navbarNav">
+          <ul class="navbar-nav">
+            <li class="nav-item">
+              <a class="nav-link active" href="index.html">Home</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="products.html">Products</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="gallery.html">Gallery</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="about.html">About Us</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="contact.html">Contact</a>
+            </li>
+            <!-- User Authentication Buttons -->
+            <li class="nav-item auth-buttons" id="authButtons">
+              <button class="nav-link login-btn" id="navLoginBtn">Sign In</button>
+              <button class="nav-link signup-btn" id="navSignupBtn">Sign Up</button>
+            </li>
+            <!-- User Profile (Shown when logged in) -->
+            <li class="nav-item user-profile" id="userProfile" style="display: none;">
+              <div class="user-profile-container">
+                <div class="user-avatar-small" id="userAvatar">
+                  <i class="fas fa-user-circle"></i>
+                </div>
+                <span class="user-name-small" id="userNameSmall">John</span>
+                <i class="fas fa-chevron-down user-dropdown-arrow"></i>
+              </div>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link search-icon" id="searchIcon">
+                <i class="fas fa-search"></i>
+              </a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <!-- Carousel -->
+    <div class="carousel-container">
+      <div class="carousel-slides">
+        <!-- Slide 1 -->
+        <div class="carousel-slide active">
+          <img
+            src="https://images.unsplash.com/photo-1540420773420-3366772f4999?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1600&q=80"
+            alt="Fresh Organic Vegetables">
+          <div class="carousel-caption">
+            <h1>Fresh Organic Vegetables</h1>
+            <p>Hand-picked from local farms, our vegetables are grown without pesticides or chemicals for the purest
+              taste and maximum nutrition.</p>
+            <a href="products.html" class="btn-primary">Shop Now</a>
+          </div>
+        </div>
+
+        <!-- Slide 2 -->
+        <div class="carousel-slide">
+          <img src="https://images.unsplash.com/photo-1610832958506-aa56368176cf?auto=format&fit=crop&w=1600&q=80"
+            alt="Organic Fruits">
+          <div class="carousel-caption">
+            <h1>Seasonal Organic Fruits</h1>
+            <p>Enjoy nature's candy at its finest. Our fruits are harvested at peak ripeness for exceptional flavor and
+              nutritional value.</p>
+            <a href="products.html" class="btn-primary">Explore Fruits</a>
+          </div>
+        </div>
+
+        <!-- Slide 3 -->
+        <div class="carousel-slide">
+          <img src="img/farm.png"
+            alt="Organic Grains">
+          <div class="carousel-caption">
+            <h1>Pure Organic Grains</h1>
+            <p>From farm to table, our grains are cultivated using sustainable methods to preserve their natural
+              goodness and flavor.</p>
+            <a href="products.html" class="btn-primary">Discover Grains</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Carousel Controls -->
+      <div class="carousel-controls">
+        <button class="carousel-btn prev-btn">
+          <i class="fas fa-chevron-left"></i>
+        </button>
+        <div class="carousel-indicators">
+          <div class="carousel-indicator active"></div>
+          <div class="carousel-indicator"></div>
+          <div class="carousel-indicator"></div>
+        </div>
+        <button class="carousel-btn next-btn">
+          <i class="fas fa-chevron-right"></i>
+        </button>
+      </div>
+    </div>
+
+
+    <!-- Hot Deals / Best Sellers Slider -->
+    <section class="popular-products">
+      <div class="container">
+        <div class="section-header">
+          <h2>Hot Deals / Best Sellers</h2>
+          <p>Our most popular products loved by customers. Limited time offers available.</p>
+        </div>
+
+        <div class="product-slider">
+          <div class="product-slider-container">
+            <div class="product-slide">
+              <div class="product-card">
+                <div class="product-badge">Bestseller</div>
+                <img src="img/Organic Chili Powder.png"
+                  class="img-fluid" alt="Chili Powder">
+                <div class="overlay"><a href="#"><i class="fas fa-shopping-cart"></i> Add to Cart</a></div>
+                <h5>Organic Chili Powder</h5>
+                <div class="product-price">$8.99</div>
+              </div>
+              <div class="product-card">
+                <div class="product-badge">Sale</div>
+                <img src="img/cold-pressed olive oil.png"
+                  class="img-fluid" alt="Olive Oil">
+                <div class="overlay"><a href="#"><i class="fas fa-shopping-cart"></i> Add to Cart</a></div>
+                <h5>Cold-Pressed Olive Oil</h5>
+                <div class="product-price">$15.99</div>
+              </div>
+              <div class="product-card">
+                <div class="product-badge">Popular</div>
+                <img src="img/pure organic ghee.png"
+                  class="img-fluid" alt="Ghee">
+                <div class="overlay"><a href="#"><i class="fas fa-shopping-cart"></i> Add to Cart</a></div>
+                <h5>Pure Organic Ghee</h5>
+                <div class="product-price">$12.49</div>
+              </div>
+            </div>
+            <div class="product-slide">
+              <div class="product-card">
+                <img src="img/organic Basmati Rice.png"
+                  class="img-fluid" alt="Rice">
+                <div class="overlay"><a href="#"><i class="fas fa-shopping-cart"></i> Add to Cart</a></div>
+                <h5>Basmati Rice</h5>
+                <div class="product-price">$7.99</div>
+              </div>
+              <div class="product-card">
+                <div class="product-badge">New</div>
+                <img src="img/whole wheat .jpg"
+                  class="img-fluid" alt="Wheat">
+                <div class="overlay"><a href="#"><i class="fas fa-shopping-cart"></i> Add to Cart</a></div>
+                <h5>Whole Wheat Flour</h5>
+                <div class="product-price">$5.99</div>
+              </div>
+              <div class="product-card">
+                <img src="img/Manuka Honey .png"
+                  class="img-fluid" alt="Honey">
+                <div class="overlay"><a href="#"><i class="fas fa-shopping-cart"></i> Add to Cart</a></div>
+                <h5>Raw Organic Honey</h5>
+                <div class="product-price">$10.99</div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="slider-controls">
+          <button class="slider-btn prev-slide"><i class="fas fa-chevron-left"></i></button>
+          <button class="slider-btn next-slide"><i class="fas fa-chevron-right"></i></button>
+        </div>
+      </div>
+    </section>
+
+    <!-- New Section: Organic Promise -->
+    <section class="organic-promise">
+      <div class="container">
+        <div class="promise-content">
+          <h2>Our Organic Promise</h2>
+          <p>At STAR Organic, we are committed to providing you with the purest, most authentic organic products. We
+            work directly with farmers who share our values of sustainability, quality, and ethical practices. Every
+            product in our store is carefully selected to ensure it meets our strict standards for organic certification
+            and quality.</p>
+          <a href="about.html" class="btn-primary">Learn More About Us</a>
+
+          <div class="promise-stats">
+            <div class="stat-item">
+              <span class="stat-number" data-count="15">0</span>
+              <span class="stat-label">Years of Experience</span>
+            </div>
+            <div class="stat-item">
+              <span class="stat-number" data-count="500">0</span>
+              <span class="stat-label">Organic Products</span>
+            </div>
+            <div class="stat-item">
+              <span class="stat-number" data-count="10000">0</span>
+              <span class="stat-label">Happy Customers</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Rating Section -->
+    <section class="rating-section">
+      <div class="container">
+        <div class="section-header">
+          <h2>Our Growing Community</h2>
+          <p>Join thousands of satisfied customers who trust STAR ORGANIC for their health and wellness</p>
+        </div>
+        <div class="rating-container">
+          <div class="rating-item">
+            <div class="rating-value">15,000+</div>
+            <div class="rating-label">Happy Customers</div>
+            <div class="rating-subtext">and growing every day</div>
+          </div>
+          <div class="rating-item">
+            <div class="rating-value">4.9/5</div>
+            <div class="rating-label">Customer Rating</div>
+            <div class="rating-subtext">based on 2,500+ reviews</div>
+          </div>
+          <div class="rating-item">
+            <div class="rating-value">98%</div>
+            <div class="rating-label">Recommend Us</div>
+            <div class="rating-subtext">to friends and family</div>
+          </div>
+          <div class="rating-item">
+            <div class="rating-value">12+</div>
+            <div class="rating-label">Years Experience</div>
+            <div class="rating-subtext">in organic farming</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section class="testimonials">
+      <div class="container testimonials-container">
+        <div class="section-header">
+          <h2>What Our Customers Say</h2>
+          <p style="color: #d29b12;">Real experiences from people who love our products</p>
+        </div>
+
+        <div class="testimonial-carousel">
+          <div class="testimonial-track" id="testimonialTrack">
+            <!-- Testimonial 1 -->
+            <div class="testimonial-item">
+              <div class="testimonial-card">
+                <div class="testimonial-quote">"</div>
+                <div class="testimonial-rating">
+                  <i class="fas fa-star"></i>
+                  <i class="fas fa-star"></i>
+                  <i class="fas fa-star"></i>
+                  <i class="fas fa-star"></i>
+                  <i class="fas fa-star"></i>
+                </div>
+                <p class="testimonial-content">"The quality of STAR Organic products is exceptional. I've been using
+                  their spices and oils for over a year now, and I can truly taste the difference. My family's health
+                  has improved, and the flavors are so authentic!"</p>
+                <div class="testimonial-author">
+                  <img
+                    src="https://images.unsplash.com/photo-1494790108755-2616b612b786?auto=format&fit=crop&w=150&q=80"
+                    alt="Sarah Johnson" class="author-avatar">
+                  <div class="author-info">
+                    <div class="author-name">Sarah Johnson</div>
+                    <div class="author-title">Regular Customer</div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Testimonial 2 -->
+            <div class="testimonial-item">
+              <div class="testimonial-card">
+                <div class="testimonial-quote">"</div>
+                <div class="testimonial-rating">
+                  <i class="fas fa-star"></i>
+                  <i class="fas fa-star"></i>
+                  <i class="fas fa-star"></i>
+                  <i class="fas fa-star"></i>
+                  <i class="fas fa-star"></i>
+                </div>
+                <p class="testimonial-content">"As a chef, I'm very particular about ingredients. STAR Organic has
+                  become my go-to source for high-quality organic products. Their spices have incredible aroma and
+                  freshness that elevates my dishes."</p>
+                <div class="testimonial-author">
+                  <img
+                    src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=150&q=80"
+                    alt="Michael Chen" class="author-avatar">
+                  <div class="author-info">
+                    <div class="author-name">Michael Chen</div>
+                    <div class="author-title">Professional Chef</div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Testimonial 3 -->
+            <div class="testimonial-item">
+              <div class="testimonial-card">
+                <div class="testimonial-quote">"</div>
+                <div class="testimonial-rating">
+                  <i class="fas fa-star"></i>
+                  <i class="fas fa-star"></i>
+                  <i class="fas fa-star"></i>
+                  <i class="fas fa-star"></i>
+                  <i class="fas fa-star-half-alt"></i>
+                </div>
+                <p class="testimonial-content">"I switched to STAR Organic for my family's health, and I've never looked
+                  back. The difference in taste and quality is remarkable. Their customer service is excellent, and
+                  delivery is always prompt."</p>
+                <div class="testimonial-author">
+                  <img
+                    src="https://images.unsplash.com/photo-1534751516642-a1af1ef26a56?auto=format&fit=crop&w=150&q=80"
+                    alt="Emma Rodriguez" class="author-avatar">
+                  <div class="author-info">
+                    <div class="author-name">Emma Rodriguez</div>
+                    <div class="author-title">Health-Conscious Parent</div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="testimonial-controls">
+            <button class="testimonial-btn prev-testimonial">
+              <i class="fas fa-chevron-left"></i>
+            </button>
+            <div class="testimonial-dots" id="testimonialDots">
+              <div class="testimonial-dot active"></div>
+              <div class="testimonial-dot"></div>
+              <div class="testimonial-dot"></div>
+            </div>
+            <button class="testimonial-btn next-testimonial">
+              <i class="fas fa-chevron-right"></i>
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- New Section: Organic Benefits -->
+    <section class="organic-benefits">
+      <div class="container">
+        <div class="section-header">
+          <h2>Why Choose Organic?</h2>
+          <p>Discover the benefits of choosing organic products for your health and the environment.</p>
+        </div>
+        <div class="benefits-container">
+          <div class="benefit-card">
+            <div class="benefit-icon">
+              <i class="fas fa-heart"></i>
+            </div>
+            <h3>Healthier Lifestyle</h3>
+            <p>Organic foods are free from harmful pesticides and chemicals, promoting better health and well-being for
+              you and your family.</p>
+          </div>
+          <div class="benefit-card">
+            <div class="benefit-icon">
+              <i class="fas fa-seedling"></i>
+            </div>
+            <h3>Environmental Protection</h3>
+            <p>Organic farming practices protect soil health, conserve water, and reduce pollution for a sustainable
+              future.</p>
+          </div>
+          <div class="benefit-card">
+            <div class="benefit-icon">
+              <i class="fas fa-award"></i>
+            </div>
+            <h3>Premium Quality</h3>
+            <p>Our products are carefully selected and tested to ensure the highest quality standards and authentic
+              taste.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- Newsletter -->
+    <section class="newsletter">
+      <div class="container">
+        <h2>Subscribe to Our Newsletter</h2>
+        <p>Stay updated with our latest products, offers, and health tips delivered to your inbox.</p>
+        <form class="newsletter-form">
+          <input type="email" placeholder="Enter your email address" required>
+          <button type="submit">Subscribe</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-content">
+        <div class="footer-column">
+          <h3>STAR ORGANIC</h3>
+          <p>Providing pure, authentic organic products since 2010. Our mission is to bring health and wellness to every
+            home through nature's best offerings.</p>
+          <div class="footer-social">
+            <a href="https://www.facebook.com" target="_blank"><i class="fab fa-facebook-f"></i></a>
+            <a href="https://www.instagram.com" target="_blank"><i class="fab fa-instagram"></i></a>
+            <a href="https://www.twitter.com" target="_blank"><i class="fab fa-twitter"></i></a>
+            <a href="https://www.pinterest.com" target="_blank"><i class="fab fa-pinterest"></i></a>
+          </div>
+        </div>
+        <div class="footer-column">
+          <h3>Quick Links</h3>
+          <ul class="footer-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="products.html">Products</a></li>
+            <li><a href="gallery.html">Gallery</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+        <div class="footer-column">
+          <h3>Customer Service</h3>
+          <ul class="footer-links">
+            <li><a href="shipping.html">Shipping Information</a></li>
+            <li><a href="returns.html">Returns & Refunds</a></li>
+            <li><a href="faq.html">FAQ</a></li>
+            <li><a href="terms.html">Terms & Conditions</a></li>
+            <li><a href="privacy.html">Privacy Policy</a></li>
+          </ul>
+        </div>
+        <div class="footer-column">
+          <h3>Contact Us</h3>
+          <ul class="footer-links">
+            <li><i class="fas fa-map-marker-alt me-2"></i> 123 Organic Street, Green City</li>
+            <li><i class="fas fa-phone me-2"></i> +1 (555) 123-4567</li>
+            <li><i class="fas fa-envelope me-2"></i> info@starorganic.com</li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2023 STAR ORGANIC. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    // FIXED INTRO ANIMATION FUNCTIONALITY
+    document.addEventListener('DOMContentLoaded', function () {
+      // Check if this is the first visit to the site
+      const hasSeenIntro = sessionStorage.getItem('hasSeenIntro');
+
+      // If they haven't seen the intro yet, show it
+      if (!hasSeenIntro) {
+        showIntroAnimation();
+        sessionStorage.setItem('hasSeenIntro', 'true');
+      } else {
+        // If they've already seen it, hide the intro immediately
+        hideIntroAnimation();
+      }
+
+      // Skip Intro Button - FIXED
+      const skipIntroBtn = document.getElementById('skipIntro');
+      if (skipIntroBtn) {
+        skipIntroBtn.addEventListener('click', function () {
+          hideIntroAnimation();
+        });
+      }
+
+      // Enter Site Button - FIXED
+      const enterSiteBtn = document.getElementById('enterSite');
+      if (enterSiteBtn) {
+        enterSiteBtn.addEventListener('click', function () {
+          hideIntroAnimation();
+        });
+      }
+
+      // Discover More Button - FIXED
+      const discoverMoreBtn = document.getElementById('discoverMore');
+      if (discoverMoreBtn) {
+        discoverMoreBtn.addEventListener('click', function () {
+          hideIntroAnimation();
+          // Scroll to the organic benefits section after a brief delay
+          setTimeout(() => {
+            const benefitsSection = document.querySelector('.organic-benefits');
+            if (benefitsSection) {
+              benefitsSection.scrollIntoView({ behavior: 'smooth' });
+            }
+          }, 500);
+        });
+      }
+
+      // Create particles for the intro
+      createParticles();
+
+      // Create sparkle effects
+      createSparkles();
+
+      // Initialize carousel
+      initCarousel();
+
+      // Initialize product slider
+      initProductSlider();
+
+      // Initialize number animation for stats
+      initNumberAnimation();
+
+      // Initialize search functionality
+      initSearch();
+
+      // Initialize authentication system
+      initAuthSystem();
+
+      // Testimonial Carousel Functionality
+      let currentTestimonial = 0;
+      const testimonialItems = document.querySelectorAll('.testimonial-item');
+      const testimonialDots = document.querySelectorAll('.testimonial-dot');
+      const testimonialTrack = document.getElementById('testimonialTrack');
+      const totalTestimonials = testimonialItems.length;
+
+      function initTestimonialCarousel() {
+        if (testimonialItems.length === 0) return;
+
+        // Set up auto slide
+        setInterval(nextTestimonial, 6000);
+
+        // Add event listeners to arrows
+        const prevBtn = document.querySelector('.prev-testimonial');
+        const nextBtn = document.querySelector('.next-testimonial');
+
+        if (prevBtn) {
+          prevBtn.addEventListener('click', prevTestimonial);
+        }
+
+        if (nextBtn) {
+          nextBtn.addEventListener('click', nextTestimonial);
+        }
+
+        // Add event listeners to dots
+        testimonialDots.forEach((dot, index) => {
+          dot.addEventListener('click', () => {
+            goToTestimonial(index);
+          });
+        });
+      }
+
+      function nextTestimonial() {
+        goToTestimonial((currentTestimonial + 1) % totalTestimonials);
+      }
+
+      function prevTestimonial() {
+        goToTestimonial((currentTestimonial - 1 + totalTestimonials) % totalTestimonials);
+      }
+
+      function goToTestimonial(index) {
+        // Remove active class from current dot
+        testimonialDots[currentTestimonial].classList.remove('active');
+
+        // Update current testimonial
+        currentTestimonial = index;
+
+        // Move the track
+        testimonialTrack.style.transform = `translateX(-${currentTestimonial * 100}%)`;
+
+        // Add active class to new dot
+        testimonialDots[currentTestimonial].classList.add('active');
+      }
+
+      // Initialize the testimonial carousel
+      initTestimonialCarousel();
+    });
+
+    function showIntroAnimation() {
+      const brandIntro = document.getElementById('brandIntro');
+      if (brandIntro) {
+        brandIntro.classList.remove('hidden');
+        // Ensure main content is hidden during intro
+        document.body.style.overflow = 'hidden';
+      }
+    }
+
+    function hideIntroAnimation() {
+      const brandIntro = document.getElementById('brandIntro');
+      if (brandIntro) {
+        brandIntro.classList.add('hidden');
+        // Allow scrolling and show main content
+        document.body.style.overflow = 'auto';
+
+        // Force reflow to ensure transition works
+        void brandIntro.offsetWidth;
+      }
+    }
+
+    function createParticles() {
+      const particleSystem = document.getElementById('particleSystem');
+      if (!particleSystem) return;
+
+      const particleCount = 80;
+
+      for (let i = 0; i < particleCount; i++) {
+        const particle = document.createElement('div');
+        particle.classList.add('particle');
+
+        // Random positioning
+        const left = Math.random() * 100;
+        const delay = Math.random() * 20;
+        const duration = 12 + Math.random() * 15;
+
+        particle.style.left = `${left}%`;
+        particle.style.animationDelay = `${delay}s`;
+        particle.style.animationDuration = `${duration}s`;
+
+        // Random size
+        const size = 2 + Math.random() * 6;
+        particle.style.width = `${size}px`;
+        particle.style.height = `${size}px`;
+
+        // Random color variation
+        const colors = ['#E3A517', '#FF9800', '#FFC107', '#FFEB3B', '#FFFFFF'];
+        const color = colors[Math.floor(Math.random() * colors.length)];
+        particle.style.backgroundColor = color;
+
+        particleSystem.appendChild(particle);
+      }
+    }
+
+    function createSparkles() {
+      const intro = document.querySelector('.brand-intro');
+      if (!intro) return;
+
+      const sparkleCount = 30;
+
+      for (let i = 0; i < sparkleCount; i++) {
+        const sparkle = document.createElement('div');
+        sparkle.classList.add('sparkle');
+
+        // Random positioning
+        const left = Math.random() * 100;
+        const top = Math.random() * 100;
+        const delay = Math.random() * 5;
+        const duration = 2 + Math.random() * 3;
+
+        sparkle.style.left = `${left}%`;
+        sparkle.style.top = `${top}%`;
+        sparkle.style.animationDelay = `${delay}s`;
+        sparkle.style.animationDuration = `${duration}s`;
+
+        intro.appendChild(sparkle);
+      }
+    }
+
+    // Carousel functionality
+    let currentSlide = 0;
+    const slides = document.querySelectorAll('.carousel-slide');
+    const indicators = document.querySelectorAll('.carousel-indicator');
+    const totalSlides = slides.length;
+
+    function initCarousel() {
+      if (slides.length === 0) return;
+
+      // Show first slide
+      slides[0].classList.add('active');
+      indicators[0].classList.add('active');
+
+      // Set up auto slide
+      setInterval(nextSlide, 5000);
+
+      // Add event listeners to arrows
+      const prevBtn = document.querySelector('.prev-btn');
+      const nextBtn = document.querySelector('.next-btn');
+
+      if (prevBtn) {
+        prevBtn.addEventListener('click', prevSlide);
+      }
+
+      if (nextBtn) {
+        nextBtn.addEventListener('click', nextSlide);
+      }
+
+      // Add event listeners to indicators
+      indicators.forEach((indicator, index) => {
+        indicator.addEventListener('click', () => {
+          goToSlide(index);
+        });
+      });
+    }
+
+    function nextSlide() {
+      goToSlide((currentSlide + 1) % totalSlides);
+    }
+
+    function prevSlide() {
+      goToSlide((currentSlide - 1 + totalSlides) % totalSlides);
+    }
+
+    function goToSlide(slideIndex) {
+      // Remove active class from current slide and indicator
+      slides[currentSlide].classList.remove('active');
+      indicators[currentSlide].classList.remove('active');
+
+      // Update current slide
+      currentSlide = slideIndex;
+
+      // Add active class to new slide and indicator
+      slides[currentSlide].classList.add('active');
+      indicators[currentSlide].classList.add('active');
+    }
+
+    // Product slider functionality
+    let currentProductSlide = 0;
+    const productSlides = document.querySelectorAll('.product-slide');
+    const totalProductSlides = productSlides.length;
+
+    function initProductSlider() {
+      if (productSlides.length === 0) return;
+
+      // Show first slide
+      productSlides[0].style.display = 'flex';
+
+      // Add event listeners to slider buttons
+      const prevBtn = document.querySelector('.prev-slide');
+      const nextBtn = document.querySelector('.next-slide');
+
+      if (prevBtn) {
+        prevBtn.addEventListener('click', prevProductSlide);
+      }
+
+      if (nextBtn) {
+        nextBtn.addEventListener('click', nextProductSlide);
+      }
+    }
+
+    function nextProductSlide() {
+      goToProductSlide((currentProductSlide + 1) % totalProductSlides);
+    }
+
+    function prevProductSlide() {
+      goToProductSlide((currentProductSlide - 1 + totalProductSlides) % totalProductSlides);
+    }
+
+    function goToProductSlide(slideIndex) {
+      // Hide current slide
+      productSlides[currentProductSlide].style.display = 'none';
+
+      // Update current slide
+      currentProductSlide = slideIndex;
+
+      // Show new slide
+      productSlides[currentProductSlide].style.display = 'flex';
+    }
+
+    // Animate numbers in statistics
+    function initNumberAnimation() {
+      const statNumbers = document.querySelectorAll('.stat-number');
+
+      const observer = new IntersectionObserver((entries) => {
+        entries.forEach(entry => {
+          if (entry.isIntersecting) {
+            const numberElement = entry.target;
+            const target = parseInt(numberElement.getAttribute('data-count'));
+            animateNumber(numberElement, 0, target, 2000);
+            observer.unobserve(numberElement);
+          }
+        });
+      }, { threshold: 0.5 });
+
+      statNumbers.forEach(number => {
+        observer.observe(number);
+      });
+    }
+
+    function animateNumber(element, start, end, duration) {
+      let startTimestamp = null;
+      const step = (timestamp) => {
+        if (!startTimestamp) startTimestamp = timestamp;
+        const progress = Math.min((timestamp - startTimestamp) / duration, 1);
+        const value = Math.floor(progress * (end - start) + start);
+        element.textContent = value;
+        if (progress < 1) {
+          window.requestAnimationFrame(step);
+        }
+      };
+      window.requestAnimationFrame(step);
+    }
+
+    // Navbar scroll effect
+    window.addEventListener('scroll', function () {
+      const navbar = document.querySelector('.navbar');
+      if (window.pageYOffset > 50) {
+        navbar.classList.add('scrolled');
+      } else {
+        navbar.classList.remove('scrolled');
+      }
+    });
+
+    // SEARCH FUNCTIONALITY
+    function initSearch() {
+      const searchIcon = document.getElementById('searchIcon');
+      const searchModal = document.getElementById('searchModal');
+      const closeSearch = document.getElementById('closeSearch');
+      const searchInput = document.getElementById('searchInput');
+      const searchResultsContainer = document.getElementById('searchResultsContainer');
+      const popularProductsGrid = document.getElementById('popularProductsGrid');
+      const popularProductsTitle = document.getElementById('popularProductsTitle');
+
+      // Sample product data
+      const products = [
+        { id: 1, name: "Organic Chili Powder", category: "Spices", price: "$8.99", image: "https://images.unsplash.com/photo-1596040033229-a9821ebd058d?auto=format&fit=crop&w=500&q=80" },
+        { id: 2, name: "Cold-Pressed Olive Oil", category: "Oils", price: "$15.99", image: "https://images.unsplash.com/photo-1632877943287-64636ca57b7e?auto=format&fit=crop&w=500&q=80" },
+        { id: 3, name: "Pure Organic Ghee", category: "Dairy", price: "$12.49", image: "https://images.unsplash.com/photo-1608248543803-ba4f8c70ae0b?auto=format&fit=crop&w=500&q=80" },
+        { id: 4, name: "Basmati Rice", category: "Grains", price: "$7.99", image: "https://images.unsplash.com/photo-1586201375761-83865001e31c?auto=format&fit=crop&w=500&q=80" },
+        { id: 5, name: "Whole Wheat Flour", category: "Grains", price: "$5.99", image: "https://images.unsplash.com/photo-1598866596927-ef5be5c134d8?auto=format&fit=crop&w=500&q=80" },
+        { id: 6, name: "Raw Organic Honey", category: "Sweeteners", price: "$10.99", image: "https://images.unsplash.com/photo-1592924357228-91a4daadcfea?auto=format&fit=crop&w=500&q=80" },
+        { id: 7, name: "Organic Apples", category: "Fruits", price: "$4.99", image: "https://images.unsplash.com/photo-1568702846914-96b305d2aaeb?auto=format&fit=crop&w=500&q=80" },
+        { id: 8, name: "Fresh Carrots", category: "Vegetables", price: "$3.49", image: "https://images.unsplash.com/photo-1598170845058-32b9d6a5da37?auto=format&fit=crop&w=500&q=80" }
+      ];
+
+      // Popular products (first 6)
+      const popularProducts = products.slice(0, 6);
+
+      // Display popular products
+      function displayPopularProducts() {
+        popularProductsGrid.innerHTML = '';
+        popularProducts.forEach(product => {
+          const productCard = document.createElement('div');
+          productCard.className = 'search-product-card';
+          productCard.innerHTML = `
+            <img src="${product.image}" alt="${product.name}" class="search-product-img">
+            <div class="search-product-info">
+              <div class="search-product-name">${product.name}</div>
+              <div class="search-product-price">${product.price}</div>
+            </div>
+          `;
+          productCard.addEventListener('click', () => {
+            redirectToProducts(product.name, product.id);
+          });
+          popularProductsGrid.appendChild(productCard);
+        });
+      }
+
+      // Search function
+      function performSearch(query) {
+        if (query.trim() === '') {
+          searchResultsContainer.innerHTML = '';
+          popularProductsGrid.style.display = 'grid';
+          popularProductsTitle.style.display = 'block';
+          return;
+        }
+
+        popularProductsGrid.style.display = 'none';
+        popularProductsTitle.style.display = 'none';
+
+        const filteredProducts = products.filter(product =>
+          product.name.toLowerCase().includes(query.toLowerCase()) ||
+          product.category.toLowerCase().includes(query.toLowerCase())
+        );
+
+        if (filteredProducts.length > 0) {
+          let resultsHTML = `<div class="search-results-count">Found ${filteredProducts.length} product(s) for "${query}"</div>`;
+
+          filteredProducts.forEach(product => {
+            resultsHTML += `
+              <div class="search-result-item" data-product-id="${product.id}">
+                <img src="${product.image}" alt="${product.name}" class="search-result-img">
+                <div class="search-result-info">
+                  <div class="search-result-name">${product.name}</div>
+                  <div class="search-result-category">${product.category}</div>
+                </div>
+                <div class="search-result-price">${product.price}</div>
+              </div>
+            `;
+          });
+
+          resultsHTML += `
+            <div class="view-all-results">
+              <button class="view-all-btn" onclick="redirectToProducts('${query}')">
+                View All ${filteredProducts.length} Results
+              </button>
+            </div>
+          `;
+
+          searchResultsContainer.innerHTML = resultsHTML;
+
+          document.querySelectorAll('.search-result-item').forEach(item => {
+            item.addEventListener('click', function () {
+              const productId = this.getAttribute('data-product-id');
+              redirectToProducts(query, productId);
+            });
+          });
+        } else {
+          searchResultsContainer.innerHTML = `
+            <div class="no-results">
+              <p>No products found for "${query}"</p>
+              <div class="search-suggestions">
+                <div class="search-suggestions-title">Try searching for:</div>
+                <div class="search-suggestions-list">
+                  <div class="search-suggestion" data-suggestion="spices">Spices</div>
+                  <div class="search-suggestion" data-suggestion="oils">Oils</div>
+                  <div class="search-suggestion" data-suggestion="grains">Grains</div>
+                  <div class="search-suggestion" data-suggestion="fruits">Fruits</div>
+                </div>
+              </div>
+            </div>
+          `;
+
+          document.querySelectorAll('.search-suggestion').forEach(suggestion => {
+            suggestion.addEventListener('click', function () {
+              const suggestionText = this.getAttribute('data-suggestion');
+              searchInput.value = suggestionText;
+              performSearch(suggestionText);
+            });
+          });
+        }
+      }
+
+      function redirectToProducts(query, productId = null) {
+        sessionStorage.setItem('searchQuery', query);
+        if (productId) {
+          sessionStorage.setItem('highlightProductId', productId);
+        }
+        searchModal.style.display = 'none';
+        window.location.href = 'products.html';
+      }
+
+      window.redirectToProducts = redirectToProducts;
+
+      searchIcon.addEventListener('click', function () {
+        searchModal.style.display = 'block';
+        displayPopularProducts();
+        searchInput.value = '';
+        searchResultsContainer.innerHTML = '';
+        popularProductsGrid.style.display = 'grid';
+        popularProductsTitle.style.display = 'block';
+
+        setTimeout(() => {
+          searchInput.focus();
+        }, 300);
+      });
+
+      closeSearch.addEventListener('click', function () {
+        searchModal.style.display = 'none';
+      });
+
+      searchModal.addEventListener('click', function (e) {
+        if (e.target === searchModal) {
+          searchModal.style.display = 'none';
+        }
+      });
+
+      searchInput.addEventListener('input', function () {
+        const query = this.value;
+        performSearch(query);
+      });
+
+      searchInput.addEventListener('keypress', function (e) {
+        if (e.key === 'Enter') {
+          e.preventDefault();
+          const query = this.value.trim();
+          if (query) {
+            redirectToProducts(query);
+          }
+        }
+      });
+    }
+
+    // ENHANCED AUTHENTICATION SYSTEM
+    function initAuthSystem() {
+      // DOM Elements
+      const navLoginBtn = document.getElementById('navLoginBtn');
+      const navSignupBtn = document.getElementById('navSignupBtn');
+      const loginModal = document.getElementById('loginModal');
+      const signupModal = document.getElementById('signupModal');
+      const closeLogin = document.getElementById('closeLogin');
+      const closeSignup = document.getElementById('closeSignup');
+      const switchToSignup = document.getElementById('switchToSignup');
+      const switchToLogin = document.getElementById('switchToLogin');
+      const loginForm = document.getElementById('loginForm');
+      const signupForm = document.getElementById('signupForm');
+      const toggleLoginPassword = document.getElementById('toggleLoginPassword');
+      const toggleSignupPassword = document.getElementById('toggleSignupPassword');
+      const userProfile = document.getElementById('userProfile');
+      const authButtons = document.getElementById('authButtons');
+      const userMenu = document.getElementById('userMenu');
+      const logoutBtn = document.getElementById('logoutBtn');
+      const userProfileContainer = document.querySelector('.user-profile-container');
+      const signupPassword = document.getElementById('signupPassword');
+      const strengthBar = document.querySelector('.strength-bar');
+      const strengthText = document.querySelector('.strength-text span');
+      const profilePage = document.getElementById('profilePage');
+      const mainContent = document.querySelector('main');
+      const profileLink = document.getElementById('profileLink');
+      const ordersLink = document.getElementById('ordersLink');
+      const wishlistLink = document.getElementById('wishlistLink');
+      const settingsLink = document.getElementById('settingsLink');
+      const profileNavLinks = document.querySelectorAll('.profile-nav-link');
+      const profileSections = document.querySelectorAll('.profile-section');
+      const googleLogin = document.getElementById('googleLogin');
+      const googleSignup = document.getElementById('googleSignup');
+      const facebookLogin = document.getElementById('facebookLogin');
+      const facebookSignup = document.getElementById('facebookSignup');
+
+      // Check if user is already logged in
+      checkLoginStatus();
+
+      // Event Listeners
+      navLoginBtn.addEventListener('click', () => openModal(loginModal));
+      navSignupBtn.addEventListener('click', () => openModal(signupModal));
+
+      closeLogin.addEventListener('click', () => closeModal(loginModal));
+      closeSignup.addEventListener('click', () => closeModal(signupModal));
+
+      switchToSignup.addEventListener('click', (e) => {
+        e.preventDefault();
+        closeModal(loginModal);
+        openModal(signupModal);
+      });
+
+      switchToLogin.addEventListener('click', (e) => {
+        e.preventDefault();
+        closeModal(signupModal);
+        openModal(loginModal);
+      });
+
+      toggleLoginPassword.addEventListener('click', () => togglePasswordVisibility('loginPassword', toggleLoginPassword));
+      toggleSignupPassword.addEventListener('click', () => togglePasswordVisibility('signupPassword', toggleSignupPassword));
+
+      loginForm.addEventListener('submit', handleLogin);
+      signupForm.addEventListener('submit', handleSignup);
+
+      logoutBtn.addEventListener('click', handleLogout);
+
+      userProfileContainer.addEventListener('click', toggleUserMenu);
+
+      // Profile navigation
+      profileLink.addEventListener('click', (e) => {
+        e.preventDefault();
+        showProfilePage();
+        switchProfileSection('profile');
+        userMenu.style.display = 'none';
+      });
+
+      ordersLink.addEventListener('click', (e) => {
+        e.preventDefault();
+        showProfilePage();
+        switchProfileSection('orders');
+        userMenu.style.display = 'none';
+      });
+
+      wishlistLink.addEventListener('click', (e) => {
+        e.preventDefault();
+        showProfilePage();
+        switchProfileSection('wishlist');
+        userMenu.style.display = 'none';
+      });
+
+      settingsLink.addEventListener('click', (e) => {
+        e.preventDefault();
+        showProfilePage();
+        switchProfileSection('settings');
+        userMenu.style.display = 'none';
+      });
+
+      // Profile section navigation
+      profileNavLinks.forEach(link => {
+        link.addEventListener('click', (e) => {
+          e.preventDefault();
+          const section = link.getAttribute('data-section');
+          switchProfileSection(section);
+        });
+      });
+
+      // Social login buttons
+      googleLogin.addEventListener('click', () => handleSocialLogin('google'));
+      googleSignup.addEventListener('click', () => handleSocialLogin('google'));
+      facebookLogin.addEventListener('click', () => handleSocialLogin('facebook'));
+      facebookSignup.addEventListener('click', () => handleSocialLogin('facebook'));
+
+      // Close user menu when clicking outside
+      document.addEventListener('click', (e) => {
+        if (!userProfile.contains(e.target) && !userMenu.contains(e.target)) {
+          userMenu.style.display = 'none';
+        }
+      });
+
+      // Password strength indicator
+      signupPassword.addEventListener('input', updatePasswordStrength);
+
+      // Modal close on outside click
+      window.addEventListener('click', (e) => {
+        if (e.target === loginModal) closeModal(loginModal);
+        if (e.target === signupModal) closeModal(signupModal);
+      });
+
+      // Functions
+      function openModal(modal) {
+        modal.style.display = 'block';
+        document.body.style.overflow = 'hidden';
+      }
+
+      function closeModal(modal) {
+        modal.style.display = 'none';
+        document.body.style.overflow = 'auto';
+        // Reset forms
+        loginForm.reset();
+        signupForm.reset();
+        resetPasswordStrength();
+      }
+
+      function togglePasswordVisibility(passwordFieldId, toggleBtn) {
+        const passwordField = document.getElementById(passwordFieldId);
+        const icon = toggleBtn.querySelector('i');
+
+        if (passwordField.type === 'password') {
+          passwordField.type = 'text';
+          icon.classList.remove('fa-eye');
+          icon.classList.add('fa-eye-slash');
+        } else {
+          passwordField.type = 'password';
+          icon.classList.remove('fa-eye-slash');
+          icon.classList.add('fa-eye');
+        }
+      }
+
+      function updatePasswordStrength() {
+        const password = signupPassword.value;
+        let strength = 0;
+        let color = '#ff4757'; // Red
+        let text = 'Weak';
+
+        if (password.length >= 8) strength += 1;
+        if (password.match(/[a-z]/) && password.match(/[A-Z]/)) strength += 1;
+        if (password.match(/\d/)) strength += 1;
+        if (password.match(/[^a-zA-Z\d]/)) strength += 1;
+
+        if (strength === 1) {
+          color = '#ff4757'; // Red
+          text = 'Weak';
+        } else if (strength === 2) {
+          color = '#ffa502'; // Orange
+          text = 'Fair';
+        } else if (strength === 3) {
+          color = '#2ed573'; // Green
+          text = 'Good';
+        } else if (strength === 4) {
+          color = '#2ed573'; // Green
+          text = 'Strong';
+        }
+
+        strengthBar.style.width = `${strength * 25}%`;
+        strengthBar.style.backgroundColor = color;
+        strengthText.textContent = text;
+        strengthText.style.color = color;
+      }
+
+      function resetPasswordStrength() {
+        strengthBar.style.width = '0%';
+        strengthText.textContent = 'Weak';
+        strengthText.style.color = '#ff4757';
+      }
+
+      function handleLogin(e) {
+        e.preventDefault();
+
+        const email = document.getElementById('loginEmail').value;
+        const password = document.getElementById('loginPassword').value;
+        const rememberMe = document.getElementById('rememberMe').checked;
+
+        // Simple validation
+        if (!email || !password) {
+          showMessage('Please fill in all fields', 'error');
+          return;
+        }
+
+        // Simulate API call
+        setTimeout(() => {
+          // For demo purposes, accept any email/password
+          const user = {
+            firstName: 'John',
+            lastName: 'Doe',
+            email: email
+          };
+
+          // Save user data to localStorage
+          localStorage.setItem('user', JSON.stringify(user));
+          if (rememberMe) {
+            localStorage.setItem('rememberMe', 'true');
+          }
+
+          // Update UI
+          updateUIAfterLogin(user);
+
+          // Close modal and show success message
+          closeModal(loginModal);
+          showMessage('Successfully logged in!', 'success');
+        }, 1000);
+      }
+
+      function handleSignup(e) {
+        e.preventDefault();
+
+        const firstName = document.getElementById('firstName').value;
+        const lastName = document.getElementById('lastName').value;
+        const email = document.getElementById('signupEmail').value;
+        const password = document.getElementById('signupPassword').value;
+        const confirmPassword = document.getElementById('confirmPassword').value;
+        const agreeTerms = document.getElementById('agreeTerms').checked;
+
+        // Validation
+        if (!firstName || !lastName || !email || !password || !confirmPassword) {
+          showMessage('Please fill in all fields', 'error');
+          return;
+        }
+
+        if (password !== confirmPassword) {
+          showMessage('Passwords do not match', 'error');
+          return;
+        }
+
+        if (!agreeTerms) {
+          showMessage('Please agree to the terms and conditions', 'error');
+          return;
+        }
+
+        // Simulate API call
+        setTimeout(() => {
+          const user = {
+            firstName: firstName,
+            lastName: lastName,
+            email: email
+          };
+
+          // Save user data to localStorage
+          localStorage.setItem('user', JSON.stringify(user));
+
+          // Update UI
+          updateUIAfterLogin(user);
+
+          // Close modal and show success message
+          closeModal(signupModal);
+          showMessage('Account created successfully!', 'success');
+        }, 1000);
+      }
+
+      function handleLogout(e) {
+        e.preventDefault();
+
+        // Remove user data from localStorage
+        localStorage.removeItem('user');
+        localStorage.removeItem('rememberMe');
+
+        // Update UI
+        authButtons.style.display = 'flex';
+        userProfile.style.display = 'none';
+        userMenu.style.display = 'none';
+        hideProfilePage();
+
+        // Show success message
+        showMessage('Successfully logged out', 'success');
+      }
+
+      function checkLoginStatus() {
+        const userData = localStorage.getItem('user');
+        const rememberMe = localStorage.getItem('rememberMe');
+
+        if (userData && rememberMe) {
+          const user = JSON.parse(userData);
+          updateUIAfterLogin(user);
+        }
+      }
+
+      function updateUIAfterLogin(user) {
+        // Update navbar
+        authButtons.style.display = 'none';
+        userProfile.style.display = 'flex';
+
+        // Update user info
+        document.getElementById('userNameSmall').textContent = user.firstName;
+        document.getElementById('userDisplayName').textContent = `${user.firstName} ${user.lastName}`;
+        document.getElementById('userDisplayEmail').textContent = user.email;
+        document.getElementById('profileUserName').textContent = `${user.firstName} ${user.lastName}`;
+        document.getElementById('profileUserEmail').textContent = user.email;
+      }
+
+      function toggleUserMenu() {
+        if (userMenu.style.display === 'block') {
+          userMenu.style.display = 'none';
+        } else {
+          userMenu.style.display = 'block';
+        }
+      }
+
+      function showProfilePage() {
+        mainContent.style.display = 'none';
+        profilePage.style.display = 'block';
+        loadProfileData();
+        loadOrdersData();
+        loadWishlistData();
+      }
+
+      function hideProfilePage() {
+        profilePage.style.display = 'none';
+        mainContent.style.display = 'block';
+      }
+
+      function switchProfileSection(section) {
+        // Update active nav link
+        profileNavLinks.forEach(link => {
+          link.classList.remove('active');
+          if (link.getAttribute('data-section') === section) {
+            link.classList.add('active');
+          }
+        });
+
+        // Show active section
+        profileSections.forEach(sec => {
+          sec.classList.remove('active');
+          if (sec.id === `${section}Section`) {
+            sec.classList.add('active');
+          }
+        });
+      }
+
+      function loadProfileData() {
+        const userData = localStorage.getItem('user');
+        if (userData) {
+          const user = JSON.parse(userData);
+          document.getElementById('profileFirstName').value = user.firstName;
+          document.getElementById('profileLastName').value = user.lastName;
+          document.getElementById('profileEmail').value = user.email;
+        }
+      }
+
+      function loadOrdersData() {
+        const ordersList = document.getElementById('ordersList');
+        const emptyOrders = document.getElementById('emptyOrders');
+
+        // Sample orders data
+        const orders = [
+          {
+            id: 'ORD-001',
+            date: '2023-10-15',
+            status: 'delivered',
+            total: '$45.99',
+            products: [
+              { name: 'Organic Chili Powder', image: 'https://images.unsplash.com/photo-1596040033229-a9821ebd058d?auto=format&fit=crop&w=500&q=80', price: '$8.99' },
+              { name: 'Cold-Pressed Olive Oil', image: 'https://images.unsplash.com/photo-1632877943287-64636ca57b7e?auto=format&fit=crop&w=500&q=80', price: '$15.99' }
+            ]
+          },
+          {
+            id: 'ORD-002',
+            date: '2023-10-10',
+            status: 'pending',
+            total: '$28.49',
+            products: [
+              { name: 'Pure Organic Ghee', image: 'https://images.unsplash.com/photo-1608248543803-ba4f8c70ae0b?auto=format&fit=crop&w=500&q=80', price: '$12.49' },
+              { name: 'Basmati Rice', image: 'https://images.unsplash.com/photo-1586201375761-83865001e31c?auto=format&fit=crop&w=500&q=80', price: '$7.99' }
+            ]
+          }
+        ];
+
+        if (orders.length > 0) {
+          ordersList.innerHTML = '';
+          orders.forEach(order => {
+            const orderCard = document.createElement('div');
+            orderCard.className = 'order-card';
+            orderCard.innerHTML = `
+              <div class="order-header">
+                <div>
+                  <h4>Order #${order.id}</h4>
+                  <p>Placed on ${order.date}</p>
+                </div>
+                <div class="order-status ${order.status === 'delivered' ? 'status-delivered' : 'status-pending'}">
+                  ${order.status === 'delivered' ? 'Delivered' : 'Processing'}
+                </div>
+              </div>
+              <div class="order-products">
+                ${order.products.map(product => `
+                  <img src="${product.image}" alt="${product.name}" class="order-product-img">
+                `).join('')}
+              </div>
+              <div class="order-footer">
+                <div>
+                  <strong>Total: ${order.total}</strong>
+                </div>
+                <div>
+                  <a href="#" class="btn-primary">View Details</a>
+                </div>
+              </div>
+            `;
+            ordersList.appendChild(orderCard);
+          });
+          emptyOrders.style.display = 'none';
+        } else {
+          ordersList.innerHTML = '';
+          emptyOrders.style.display = 'block';
+        }
+      }
+
+      function loadWishlistData() {
+        const wishlistGrid = document.getElementById('wishlistGrid');
+        const emptyWishlist = document.getElementById('emptyWishlist');
+
+        // Sample wishlist data
+        const wishlistItems = [
+          { id: 1, name: 'Organic Chili Powder', price: '$8.99', image: 'https://images.unsplash.com/photo-1596040033229-a9821ebd058d?auto=format&fit=crop&w=500&q=80' },
+          { id: 2, name: 'Cold-Pressed Olive Oil', price: '$15.99', image: 'https://images.unsplash.com/photo-1632877943287-64636ca57b7e?auto=format&fit=crop&w=500&q=80' },
+          { id: 3, name: 'Pure Organic Ghee', price: '$12.49', image: 'https://images.unsplash.com/photo-1608248543803-ba4f8c70ae0b?auto=format&fit=crop&w=500&q=80' }
+        ];
+
+        if (wishlistItems.length > 0) {
+          wishlistGrid.innerHTML = '';
+          wishlistItems.forEach(item => {
+            const wishlistCard = document.createElement('div');
+            wishlistCard.className = 'wishlist-card';
+            wishlistCard.innerHTML = `
+              <button class="wishlist-remove" data-id="${item.id}">
+                <i class="fas fa-times"></i>
+              </button>
+              <img src="${item.image}" alt="${item.name}">
+              <div class="wishlist-card-content">
+                <h4>${item.name}</h4>
+                <div class="wishlist-price">${item.price}</div>
+                <button class="btn-primary" style="width: 100%;">Add to Cart</button>
+              </div>
+            `;
+            wishlistGrid.appendChild(wishlistCard);
+          });
+          emptyWishlist.style.display = 'none';
+        } else {
+          wishlistGrid.innerHTML = '';
+          emptyWishlist.style.display = 'block';
+        }
+      }
+
+      function handleSocialLogin(provider) {
+        // In a real application, this would redirect to the provider's authentication page
+        // For demo purposes, we'll simulate a successful login
+        setTimeout(() => {
+          const user = {
+            firstName: 'Social',
+            lastName: 'User',
+            email: `user@${provider}.com`
+          };
+
+          // Save user data to localStorage
+          localStorage.setItem('user', JSON.stringify(user));
+
+          // Update UI
+          updateUIAfterLogin(user);
+
+          // Close modal and show success message
+          closeModal(loginModal);
+          closeModal(signupModal);
+          showMessage(`Successfully logged in with ${provider}!`, 'success');
+        }, 1000);
+      }
+
+      function showMessage(message, type) {
+        // Create message element
+        const messageEl = document.createElement('div');
+        messageEl.className = 'success-message';
+        messageEl.textContent = message;
+
+        // Style based on type
+        if (type === 'error') {
+          messageEl.style.background = '#ff4757';
+        } else if (type === 'success') {
+          messageEl.style.background = '#2ed573';
+        }
+
+        // Add to page
+        document.body.appendChild(messageEl);
+
+        // Remove after animation
+        setTimeout(() => {
+          messageEl.remove();
+        }, 3000);
+      }
+    }
+  </script>
+</body>
+
+</html>

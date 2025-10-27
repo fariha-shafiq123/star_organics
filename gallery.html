@@ -1,0 +1,705 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gallery - STAR Organic</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@600;700&family=Roboto:wght@400;500&display=swap"
+        rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="css/gallery.css">
+
+</head>
+
+<body>
+    <!-- Background Pattern -->
+    <div class="background-pattern"></div>
+
+    <!-- Navbar -->
+    <header>
+        <nav class="navbar navbar-expand-lg fixed-top">
+            <div class="container">
+                <a class="navbar-brand" href="index.html">
+                    <i class="fas fa-leaf me-2"></i>STAR Organic
+                </a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
+                    aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse justify-content-end" id="navbarNav">
+                    <ul class="navbar-nav">
+                        <li class="nav-item">
+                            <a class="nav-link" href="index.html">Home</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="products.html">Products</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link active" href="gallery.html">Gallery</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="about.html">About Us</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="contact.html">Contact</a>
+                        </li>
+                        <li class="nav-item nav-favorites">
+                            <a class="nav-link" href="#" data-bs-toggle="modal" data-bs-target="#favoritesModal">
+                                <i class="fas fa-heart"></i>
+                                <span class="badge" id="favoritesCount">0</span>
+                            </a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Page Header -->
+    <section class="page-header">
+        <div class="header-bg-overlay"></div>
+        <div class="container">
+            <div class="header-content">
+                <h1>Organic Gallery</h1>
+                <p>Discover the vibrant world of pure, natural products from farm to table</p>
+                <div class="header-decoration">
+                    <div class="decoration-leaf">
+                        <i class="fas fa-leaf"></i>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Filter -->
+    <section class="gallery-filter">
+        <div class="container">
+            <div class="filter-header">
+                <h2>Explore Our Collection</h2>
+                <p>Filter by category to find your favorite organic products</p>
+            </div>
+            <div class="filter-buttons">
+                <button class="filter-btn active" data-filter="all">
+                    <i class="fas fa-th-large me-2"></i>All Products
+                </button>
+                <button class="filter-btn" data-filter="staples">
+                    <i class="fas fa-wheat-alt me-2"></i>Staples
+                </button>
+                <button class="filter-btn" data-filter="breakfast">
+                    <i class="fas fa-egg me-2"></i>Breakfast
+                </button>
+                <button class="filter-btn" data-filter="oil">
+                    <i class="fas fa-oil-can me-2"></i>Oil & Ghee
+                </button>
+                <button class="filter-btn" data-filter="spices">
+                    <i class="fas fa-mortar-pestle me-2"></i>Spices
+                </button>
+                <button class="filter-btn" data-filter="specialty">
+                    <i class="fas fa-star me-2"></i>Specialty
+                </button>
+                <button class="filter-btn" data-filter="farm">
+                    <i class="fas fa-tractor me-2"></i>Our Farms
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Grid -->
+    <section class="gallery-section">
+        <div class="container">
+            <div class="gallery-grid">
+                <!-- Staples Category -->
+                <div class="gallery-item" data-category="staples" data-id="1">
+                    <div class="gallery-image">
+                        <img src="img/organic Basmati Rice.png"
+                            alt="Organic Basmati Rice">
+                        <div class="category-badge staples">Staples</div>
+                        <div class="gallery-overlay">
+                            <div class="overlay-content">
+                                <h3>Organic Basmati Rice</h3>
+                                <p>Premium long-grain rice with exquisite aroma and delicate flavor</p>
+                                <div class="overlay-actions">
+                                    <a href="products.html?category=staples" class="btn-overlay">
+                                        <i class="fas fa-shopping-bag me-2"></i>Shop Now
+                                    </a>
+                                    <button class="btn-overlay-secondary favorite-btn" data-id="1" data-title="Organic Basmati Rice" data-description="Premium long-grain rice with exquisite aroma and delicate flavor" data-image="https://images.unsplash.com/photo-1586201375761-83865001e31c?auto=format&fit=crop&w=600&q=80">
+                                        <i class="fas fa-heart"></i>
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="gallery-item" data-category="staples" data-id="2">
+                    <div class="gallery-image">
+                        <img src="img/Whole Wheat Flour.png"
+                            alt="Whole Wheat Flour">
+                        <div class="category-badge staples">Staples</div>
+                        <div class="gallery-overlay">
+                            <div class="overlay-content">
+                                <h3>Whole Wheat Flour</h3>
+                                <p>Stone-ground flour preserving all natural nutrients and fiber</p>
+                                <div class="overlay-actions">
+                                    <a href="products.html?category=staples" class="btn-overlay">
+                                        <i class="fas fa-shopping-bag me-2"></i>Shop Now
+                                    </a>
+                                    <button class="btn-overlay-secondary favorite-btn" data-id="2" data-title="Whole Wheat Flour" data-description="Stone-ground flour preserving all natural nutrients and fiber" data-image="https://images.unsplash.com/photo-1598866596927-ef5be5c134d8?auto=format&fit=crop&w=600&q=80">
+                                        <i class="fas fa-heart"></i>
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="gallery-item" data-category="staples" data-id="3">
+                    <div class="gallery-image">
+                        <img src="img/Lentils .png"
+                            alt="Organic Lentils">
+                        <div class="category-badge staples">Staples</div>
+                        <div class="gallery-overlay">
+                            <div class="overlay-content">
+                                <h3>Organic Lentils</h3>
+                                <p>Protein-rich lentils, perfect for nutritious meals</p>
+                                <div class="overlay-actions">
+                                    <a href="products.html?category=staples" class="btn-overlay">
+                                        <i class="fas fa-shopping-bag me-2"></i>Shop Now
+                                    </a>
+                                    <button class="btn-overlay-secondary favorite-btn" data-id="3" data-title="Organic Lentils" data-description="Protein-rich lentils, perfect for nutritious meals" data-image="https://images.unsplash.com/photo-1596367407372-96cb8853db59?auto=format&fit=crop&w=600&q=80">
+                                        <i class="fas fa-heart"></i>
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Breakfast Category -->
+                <div class="gallery-item" data-category="breakfast" data-id="4">
+                    <div class="gallery-image">
+                        <img src="img/raw organic honey.png"
+                            alt="Organic Honey">
+                        <div class="category-badge breakfast">Breakfast</div>
+                        <div class="gallery-overlay">
+                            <div class="overlay-content">
+                                <h3>Organic Honey</h3>
+                                <p>Pure, raw honey with natural enzymes and health benefits</p>
+                                <div class="overlay-actions">
+                                    <a href="products.html?category=breakfast" class="btn-overlay">
+                                        <i class="fas fa-shopping-bag me-2"></i>Shop Now
+                                    </a>
+                                    <button class="btn-overlay-secondary favorite-btn" data-id="4" data-title="Organic Honey" data-description="Pure, raw honey with natural enzymes and health benefits" data-image="https://images.unsplash.com/photo-1582515073490-39981397c445?auto=format&fit=crop&w=600&q=80">
+                                        <i class="fas fa-heart"></i>
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="gallery-item" data-category="breakfast" data-id="5">
+                    <div class="gallery-image">
+                        <img src="img/Granola Cereal .png"
+                            alt="Granola Cereal">
+                        <div class="category-badge breakfast">Breakfast</div>
+                        <div class="gallery-overlay">
+                            <div class="overlay-content">
+                                <h3>Granola Cereal</h3>
+                                <p>Crunchy granola with nuts, seeds, and dried fruits</p>
+                                <div class="overlay-actions">
+                                    <a href="products.html?category=breakfast" class="btn-overlay">
+                                        <i class="fas fa-shopping-bag me-2"></i>Shop Now
+                                    </a>
+                                    <button class="btn-overlay-secondary favorite-btn" data-id="5" data-title="Granola Cereal" data-description="Crunchy granola with nuts, seeds, and dried fruits" data-image="https://images.unsplash.com/photo-1563805042-7684c019e1cb?auto=format&fit=crop&w=600&q=80">
+                                        <i class="fas fa-heart"></i>
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="gallery-item" data-category="breakfast" data-id="6">
+                    <div class="gallery-image">
+                        <img src="img/pine apple .jpg"
+                            alt="Organic Jam">
+                        <div class="category-badge breakfast">Breakfast</div>
+                        <div class="gallery-overlay">
+                            <div class="overlay-content">
+                                <h3>Organic Jam</h3>
+                                <p>Sweet preserves made with organic fruits and minimal sugar</p>
+                                <div class="overlay-actions">
+                                    <a href="products.html?category=breakfast" class="btn-overlay">
+                                        <i class="fas fa-shopping-bag me-2"></i>Shop Now
+                                    </a>
+                                    <button class="btn-overlay-secondary favorite-btn" data-id="6" data-title="Organic Jam" data-description="Sweet preserves made with organic fruits and minimal sugar" data-image="https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?auto=format&fit=crop&w=600&q=80">
+                                        <i class="fas fa-heart"></i>
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Oil & Ghee Category -->
+                <div class="gallery-item" data-category="oil" data-id="7">
+                    <div class="gallery-image">
+                        <img src="img/oil.png"
+                            alt="Cold-Pressed Oil">
+                        <div class="category-badge oil">Oil & Ghee</div>
+                        <div class="gallery-overlay">
+                            <div class="overlay-content">
+                                <h3>Cold-Pressed Oil</h3>
+                                <p>Pure oils extracted without heat to preserve nutrients</p>
+                                <div class="overlay-actions">
+                                    <a href="products.html?category=oil" class="btn-overlay">
+                                        <i class="fas fa-shopping-bag me-2"></i>Shop Now
+                                    </a>
+                                    <button class="btn-overlay-secondary favorite-btn" data-id="7" data-title="Cold-Pressed Oil" data-description="Pure oils extracted without heat to preserve nutrients" data-image="https://images.unsplash.com/photo-1536939459926-301728717817?auto=format&fit=crop&w=600&q=80">
+                                        <i class="fas fa-heart"></i>
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="gallery-item" data-category="oil" data-id="8">
+                    <div class="gallery-image">
+                        <img src="img/ghee.png"
+                            alt="Organic Ghee">
+                        <div class="category-badge oil">Oil & Ghee</div>
+                        <div class="gallery-overlay">
+                            <div class="overlay-content">
+                                <h3>Organic Ghee</h3>
+                                <p>Clarified butter with rich flavor and high smoke point</p>
+                                <div class="overlay-actions">
+                                    <a href="products.html?category=oil" class="btn-overlay">
+                                        <i class="fas fa-shopping-bag me-2"></i>Shop Now
+                                    </a>
+                                    <button class="btn-overlay-secondary favorite-btn" data-id="8" data-title="Organic Ghee" data-description="Clarified butter with rich flavor and high smoke point" data-image="https://images.unsplash.com/photo-1603661685856-5b2b0b5b5b5b?auto=format&fit=crop&w=600&q=80">
+                                        <i class="fas fa-heart"></i>
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Spices Category -->
+                <div class="gallery-item" data-category="spices" data-id="9">
+                    <div class="gallery-image">
+                        <img src="img/Organic Spice .png"
+                            alt="Organic Spices">
+                        <div class="category-badge spices">Spices</div>
+                        <div class="gallery-overlay">
+                            <div class="overlay-content">
+                                <h3>Organic Spices</h3>
+                                <p>Freshly ground spices for authentic flavor and aroma</p>
+                                <div class="overlay-actions">
+                                    <a href="products.html?category=spices" class="btn-overlay">
+                                        <i class="fas fa-shopping-bag me-2"></i>Shop Now
+                                    </a>
+                                    <button class="btn-overlay-secondary favorite-btn" data-id="9" data-title="Organic Spices" data-description="Freshly ground spices for authentic flavor and aroma" data-image="https://images.unsplash.com/photo-1596040033229-a9821ebd058d?auto=format&fit=crop&w=600&q=80">
+                                        <i class="fas fa-heart"></i>
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Specialty Category -->
+                <div class="gallery-item" data-category="specialty" data-id="10">
+                    <div class="gallery-image">
+                        <img src="img/tea.png"
+                            alt="Organic Tea">
+                        <div class="category-badge specialty">Specialty</div>
+                        <div class="gallery-overlay">
+                            <div class="overlay-content">
+                                <h3>Organic Tea</h3>
+                                <p>Hand-picked tea leaves with delicate flavors and aromas</p>
+                                <div class="overlay-actions">
+                                    <a href="products.html?category=specialty" class="btn-overlay">
+                                        <i class="fas fa-shopping-bag me-2"></i>Shop Now
+                                    </a>
+                                    <button class="btn-overlay-secondary favorite-btn" data-id="10" data-title="Organic Tea" data-description="Hand-picked tea leaves with delicate flavors and aromas" data-image="https://images.unsplash.com/photo-1544787219-7f47ccb76574?auto=format&fit=crop&w=600&q=80">
+                                        <i class="fas fa-heart"></i>
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="gallery-item" data-category="specialty" data-id="11">
+                    <div class="gallery-image">
+                        <img src="img/coffe.png"
+                            alt="Organic Coffee">
+                        <div class="category-badge specialty">Specialty</div>
+                        <div class="gallery-overlay">
+                            <div class="overlay-content">
+                                <h3>Organic Coffee</h3>
+                                <p>Premium coffee beans with rich flavor and aroma</p>
+                                <div class="overlay-actions">
+                                    <a href="products.html?category=specialty" class="btn-overlay">
+                                        <i class="fas fa-shopping-bag me-2"></i>Shop Now
+                                    </a>
+                                    <button class="btn-overlay-secondary favorite-btn" data-id="11" data-title="Organic Coffee" data-description="Premium coffee beans with rich flavor and aroma" data-image="https://images.unsplash.com/photo-1563241527-3004b7be0ffd?auto=format&fit=crop&w=600&q=80">
+                                        <i class="fas fa-heart"></i>
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Our Farms Category -->
+                <div class="gallery-item" data-category="farm" data-id="12">
+                    <div class="gallery-image">
+                        <img src="https://images.unsplash.com/photo-1500382017468-9049fed747ef?auto=format&fit=crop&w=600&q=80"
+                            alt="Our Organic Farm">
+                        <div class="category-badge farm">Our Farms</div>
+                        <div class="gallery-overlay">
+                            <div class="overlay-content">
+                                <h3>Our Organic Farm</h3>
+                                <p>Experience the source of our pure, organic products</p>
+                                <div class="overlay-actions">
+                                    <a href="about.html" class="btn-overlay">
+                                        <i class="fas fa-map-marker-alt me-2"></i>Visit Farm
+                                    </a>
+                                    <button class="btn-overlay-secondary favorite-btn" data-id="12" data-title="Our Organic Farm" data-description="Experience the source of our pure, organic products" data-image="https://images.unsplash.com/photo-1500382017468-9049fed747ef?auto=format&fit=crop&w=600&q=80">
+                                        <i class="fas fa-heart"></i>
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta-section">
+        <div class="cta-bg-overlay"></div>
+        <div class="container">
+            <div class="cta-content">
+                <h2>Ready to Go Organic?</h2>
+                <p>Join thousands of satisfied customers enjoying the benefits of pure, natural products</p>
+                <div class="cta-buttons">
+                    <a href="products.html" class="btn-primary">
+                        <i class="fas fa-shopping-bag me-2"></i>Shop All Products
+                    </a>
+                    <a href="about.html" class="btn-secondary">
+                        <i class="fas fa-leaf me-2"></i>Our Story
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                 <div class="footer-section">
+                    <h4>About STAR Organic</h4>
+                    <p>We are committed to providing the highest quality organic products while promoting sustainable agriculture and healthy living.</p>
+                    <div class="social-links">
+                        <a href="https://www.facebook.com" target="_blank"><i class="fab fa-facebook-f"></i></a>
+                        <a href="https://www.instagram.com" target="_blank"><i class="fab fa-instagram"></i></a>
+                        <a href="https://www.twitter.com" target="_blank"><i class="fab fa-twitter"></i></a>
+                        <a href="https://www.pinterest.com" target="_blank"><i class="fab fa-pinterest"></i></a>
+                    </div>
+                </div>
+
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <a href="index.html">Home</a>
+                    <a href="products.html">Products</a>
+                    <a href="gallery.html">Gallery</a>
+                    <a href="about.html">About Us</a>
+                    <a href="contact.html">Contact</a>
+                </div>
+                <div class="footer-section">
+                    <h4>Categories</h4>
+                    <a href="products.html?category=staples">Staples</a>
+                    <a href="products.html?category=breakfast">Breakfast</a>
+                    <a href="products.html?category=oil">Oil & Ghee</a>
+                    <a href="products.html?category=spices">Spices</a>
+                    <a href="products.html?category=specialty">Specialty</a>
+                </div>
+                <div class="footer-section">
+                    <h4>Contact Us</h4>
+                    <p><i class="fas fa-map-marker-alt me-2"></i>123 Organic Way, Green Valley</p>
+                    <p><i class="fas fa-phone me-2"></i>+1 (555) 123-4567</p>
+                    <p><i class="fas fa-envelope me-2"></i>info@starorganic.com</p>
+                </div>
+            </div>
+            <div class="copyright">
+                <p>&copy; 2023 STAR Organic. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Back to Top Button -->
+    <button id="backToTop">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+
+    <!-- Favorites Modal -->
+    <div class="modal fade favorites-modal" id="favoritesModal" tabindex="-1" aria-labelledby="favoritesModalLabel" aria-hidden="true">
+        <div class="modal-dialog modal-lg">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title" id="favoritesModalLabel">
+                        <i class="fas fa-heart me-2"></i>Your Favorites
+                    </h5>
+                    <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body" id="favoritesContainer">
+                    <!-- Favorites will be dynamically inserted here -->
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        // Initialize favorites from localStorage or create empty array
+        let favorites = JSON.parse(localStorage.getItem('favorites')) || [];
+
+        // DOM elements
+        const favoritesCount = document.getElementById('favoritesCount');
+        const favoritesContainer = document.getElementById('favoritesContainer');
+        const filterButtons = document.querySelectorAll('.filter-btn');
+        const galleryItems = document.querySelectorAll('.gallery-item');
+
+        // Update favorites count
+        function updateFavoritesCount() {
+            favoritesCount.textContent = favorites.length;
+        }
+
+        // Render favorites in modal
+        function renderFavorites() {
+            favoritesContainer.innerHTML = '';
+            
+            if (favorites.length === 0) {
+                favoritesContainer.innerHTML = `
+                    <div class="empty-favorites">
+                        <i class="fas fa-heart"></i>
+                        <h4>No favorites yet</h4>
+                        <p>Start adding items to your favorites by clicking the heart icon on any product</p>
+                    </div>
+                `;
+                return;
+            }
+            
+            const favoritesGrid = document.createElement('div');
+            favoritesGrid.className = 'favorites-grid';
+            
+            favorites.forEach(item => {
+                const favoriteItem = document.createElement('div');
+                favoriteItem.className = 'favorite-item';
+                favoriteItem.innerHTML = `
+                    <img src="${item.image}" alt="${item.title}" class="favorite-item-image">
+                    <div class="favorite-item-content">
+                        <h5>${item.title}</h5>
+                        <p>${item.description}</p>
+                        <div class="favorite-item-actions">
+                            <a href="products.html" class="btn-overlay" style="padding: 8px 15px; font-size: 0.8rem;">
+                                <i class="fas fa-shopping-bag me-1"></i>Shop Now
+                            </a>
+                            <button class="remove-favorite" data-id="${item.id}">
+                                <i class="fas fa-times"></i>
+                            </button>
+                        </div>
+                    </div>
+                `;
+                favoritesGrid.appendChild(favoriteItem);
+            });
+            
+            favoritesContainer.appendChild(favoritesGrid);
+            
+            // Add event listeners to remove buttons
+            document.querySelectorAll('.remove-favorite').forEach(button => {
+                button.addEventListener('click', function() {
+                    const id = this.getAttribute('data-id');
+                    removeFromFavorites(id);
+                });
+            });
+        }
+
+        // Add item to favorites
+        function addToFavorites(id, title, description, image) {
+            // Check if item is already in favorites
+            if (favorites.some(item => item.id === id)) {
+                return;
+            }
+            
+            // Add to favorites
+            favorites.push({
+                id: id,
+                title: title,
+                description: description,
+                image: image
+            });
+            
+            // Save to localStorage
+            localStorage.setItem('favorites', JSON.stringify(favorites));
+            
+            // Update UI
+            updateFavoritesCount();
+            updateFavoriteButtons();
+            
+            // Show success message
+            showFavoriteMessage('Item added to favorites!');
+        }
+
+        // Remove item from favorites
+        function removeFromFavorites(id) {
+            favorites = favorites.filter(item => item.id !== id);
+            
+            // Save to localStorage
+            localStorage.setItem('favorites', JSON.stringify(favorites));
+            
+            // Update UI
+            updateFavoritesCount();
+            updateFavoriteButtons();
+            renderFavorites();
+            
+            // Show message
+            showFavoriteMessage('Item removed from favorites');
+        }
+
+        // Update favorite buttons state
+        function updateFavoriteButtons() {
+            document.querySelectorAll('.favorite-btn').forEach(button => {
+                const id = button.getAttribute('data-id');
+                const isFavorite = favorites.some(item => item.id === id);
+                
+                if (isFavorite) {
+                    button.innerHTML = '<i class="fas fa-heart" style="color: #e53935;"></i>';
+                } else {
+                    button.innerHTML = '<i class="fas fa-heart"></i>';
+                }
+            });
+        }
+
+        // Show favorite message
+        function showFavoriteMessage(message) {
+            // Create toast element
+            const toast = document.createElement('div');
+            toast.className = 'position-fixed bottom-0 end-0 p-3';
+            toast.style.zIndex = '11';
+            toast.innerHTML = `
+                <div class="toast show" role="alert" aria-live="assertive" aria-atomic="true">
+                    <div class="toast-header" style="background: linear-gradient(135deg, var(--primary-green), var(--forest-green)); color: white;">
+                        <i class="fas fa-heart me-2"></i>
+                        <strong class="me-auto">Favorites</strong>
+                        <button type="button" class="btn-close btn-close-white" data-bs-dismiss="toast" aria-label="Close"></button>
+                    </div>
+                    <div class="toast-body">
+                        ${message}
+                    </div>
+                </div>
+            `;
+            
+            document.body.appendChild(toast);
+            
+            // Remove toast after 3 seconds
+            setTimeout(() => {
+                toast.remove();
+            }, 3000);
+        }
+
+        // Gallery filter functionality
+        filterButtons.forEach(button => {
+            button.addEventListener('click', function() {
+                // Update active button
+                filterButtons.forEach(btn => btn.classList.remove('active'));
+                this.classList.add('active');
+                
+                const filter = this.getAttribute('data-filter');
+                
+                // Filter gallery items
+                galleryItems.forEach(item => {
+                    const category = item.getAttribute('data-category');
+                    
+                    if (filter === 'all' || filter === category) {
+                        item.style.display = 'block';
+                        setTimeout(() => {
+                            item.classList.add('show');
+                        }, 50);
+                    } else {
+                        item.classList.remove('show');
+                        setTimeout(() => {
+                            item.style.display = 'none';
+                        }, 500);
+                    }
+                });
+            });
+        });
+
+        // Initialize favorite buttons
+        document.addEventListener('DOMContentLoaded', function() {
+            updateFavoritesCount();
+            updateFavoriteButtons();
+            
+            // Add event listeners to favorite buttons
+            document.querySelectorAll('.favorite-btn').forEach(button => {
+                button.addEventListener('click', function() {
+                    const id = this.getAttribute('data-id');
+                    const title = this.getAttribute('data-title');
+                    const description = this.getAttribute('data-description');
+                    const image = this.getAttribute('data-image');
+                    
+                    // Check if already in favorites
+                    const isFavorite = favorites.some(item => item.id === id);
+                    
+                    if (isFavorite) {
+                        removeFromFavorites(id);
+                    } else {
+                        addToFavorites(id, title, description, image);
+                    }
+                });
+            });
+            
+            // Show gallery items with animation
+            setTimeout(() => {
+                galleryItems.forEach(item => {
+                    item.classList.add('show');
+                });
+            }, 300);
+        });
+
+        // Back to top button
+        const backToTopButton = document.getElementById('backToTop');
+        
+        window.addEventListener('scroll', function() {
+            if (window.pageYOffset > 300) {
+                backToTopButton.style.display = 'block';
+            } else {
+                backToTopButton.style.display = 'none';
+            }
+        });
+        
+        backToTopButton.addEventListener('click', function() {
+            window.scrollTo({
+                top: 0,
+                behavior: 'smooth'
+            });
+        });
+
+        // Update favorites modal when opened
+        document.getElementById('favoritesModal').addEventListener('show.bs.modal', function() {
+            renderFavorites();
+        });
+    </script>
+</body>
+
+</html>
